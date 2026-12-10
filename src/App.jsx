@@ -5,6 +5,7 @@ import { Planner } from './components/Planner.jsx';
 import { Costs } from './components/Costs.jsx';
 import { Packing } from './components/Packing.jsx';
 import { Places } from './components/Places.jsx';
+import { BigTable } from './components/BigTable.jsx';
 import { ActivityDialog } from './components/ActivityDialog.jsx';
 import { collectLines, summarize, formatTwd } from './lib/money.js';
 import { buildIcs } from './lib/ics.js';
@@ -15,6 +16,7 @@ const PAGES = [
   ['costs', '費用', '費用總覽'],
   ['packing', '必買', '必買清單'],
   ['places', '地點', '米其林與備選'],
+  ['table', '大表', '清邁大表格'],
 ];
 
 function pageFromHash() {
@@ -22,6 +24,7 @@ function pageFromHash() {
   if (hash.startsWith('/costs')) return 'costs';
   if (hash.startsWith('/packing') || hash.startsWith('/shopping')) return 'packing';
   if (hash.startsWith('/places')) return 'places';
+  if (hash.startsWith('/table')) return 'table';
   return 'plan';
 }
 
@@ -106,6 +109,7 @@ function Shell() {
         {page === 'costs' ? <Costs /> : null}
         {page === 'packing' ? <Packing /> : null}
         {page === 'places' ? <Places /> : null}
+        {page === 'table' ? <BigTable /> : null}
       </main>
       </div>
       <div className="dock">

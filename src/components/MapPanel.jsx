@@ -4,6 +4,8 @@ import routes from '../data/routes.json';
 import catalog from '../data/catalog.json';
 import { lineForSegment, mapsUrl, placeMapsUrl } from '../lib/geo.js';
 import { MODE_COLOR, MODE_LABEL, CATEGORY_COLOR, MICHELIN_LABEL, dayColor, dayInk } from '../lib/labels.js';
+import { rowsForPlace } from '../lib/big-table.js';
+import { tilesFor, useBasemap } from '../lib/basemap.js';
 import { formatDuration, monthDayLabel } from '../lib/time.js';
 import { formatAmount } from '../lib/money.js';
 
@@ -93,6 +95,13 @@ function fillPopup(root, place) {
     row.textContent = `${label}：${value}`;
     root.append(row);
   }
+  const hits = rowsForPlace(place.id || place.placeId || '');
+  if (hits.length) {
+    const trust = document.createElement('p');
+    const risks = [...new Set(hits.map((row) => row.risk))].join('、');
+    trust.textContent = `大表格：${risks}。熱度數字是估計，不是即時統計。`;
+    root.append(trust);
+  }
   const link = document.createElement('a');
   link.href = placeMapsUrl(place);
   link.target = '_blank';
@@ -114,6 +123,8 @@ export function MapPanel({ activities, segments, days = [], day, scope, onScope,
   const [focusDate, setFocusDate] = useState(null);
   const [layers, setLayers] = useState({ michelin: false, alt: false, shop: false });
   const [rings, setRings] = useState({ 1: true, 3: true, 5: true });
+  const { dark, toggle: toggleDark } = useBasemap();
+  const tileRef = useRef(null);
   const visible = segments.filter((segment) => {
     if (scope === 'day') return segment.date === day.date;
     if (focusDate && segment.date !== focusDate) return false;
@@ -122,10 +133,6 @@ export function MapPanel({ activities, segments, days = [], day, scope, onScope,
 
   useEffect(() => {
     const map = L.map(holder.current, { scrollWheelZoom: true, zoomControl: true });
-    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      attribution: '&copy; OpenStreetMap',
-      maxZoom: 19,
-    }).addTo(map);
     groupRef.current = L.layerGroup().addTo(map);
     mapRef.current = map;
     const observer = new ResizeObserver(() => map.invalidateSize());
@@ -137,6 +144,16 @@ export function MapPanel({ activities, segments, days = [], day, scope, onScope,
       mapRef.current = null;
     };
   }, []);
+
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map) return undefined;
+    const spec = tilesFor(dark);
+    const layer = L.tileLayer(spec.url, spec.options).addTo(map);
+    layer.bringToBack();
+    tileRef.current = layer;
+    return () => layer.remove();
+  }, [dark]);
 
   useEffect(() => {
     const map = mapRef.current;
@@ -160,10 +177,10 @@ export function MapPanel({ activities, segments, days = [], day, scope, onScope,
       if (!rings[km]) continue;
       const circle = L.circle([HOTEL.lat, HOTEL.lng], {
         radius: km * 1000,
-        color: '#3E3A39',
-        weight: 1.2,
+        color: dark ? '#F6D27A' : '#3E3A39',
+        weight: 1.4,
         dashArray: '5 7',
-        fillColor: '#3E3A39',
+        fillColor: dark ? '#F6D27A' : '#3E3A39',
         fillOpacity: 0.03,
       }).addTo(group);
       circle.bindTooltip(`${km} km`, { permanent: false, direction: 'center', opacity: 0.8 });
@@ -226,7 +243,7 @@ export function MapPanel({ activities, segments, days = [], day, scope, onScope,
       hotelRoot.append(row);
     }
     L.marker([HOTEL.lat, HOTEL.lng], {
-      icon: pinIcon('pin-hotel', '#3E3A39'),
+      icon: pinIcon(dark ? 'pin-hotel is-light' : 'pin-hotel', '#3E3A39'),
       zIndexOffset: 800,
     }).addTo(group).bindPopup(hotelRoot);
     remember(HOTEL.lat, HOTEL.lng, focusDate);
@@ -260,7 +277,7 @@ export function MapPanel({ activities, segments, days = [], day, scope, onScope,
       const maxZoom = scope === 'day' ? 15 : (frame === 'all' ? 9 : 14);
       map.fitBounds(fitThese, { padding: [28, 28], maxZoom });
     }
-  }, [activities, segments, day, scope, highlightKeys, frame, focusDate, layers, rings]);
+  }, [activities, segments, day, scope, highlightKeys, frame, focusDate, layers, rings, dark]);
 
   function previewPath() {
     playRef.current();
@@ -312,11 +329,13 @@ export function MapPanel({ activities, segments, days = [], day, scope, onScope,
           <>
             <button type="button" onClick={previewPath}>路徑預覽</button>
             <button type="button" onClick={() => setFrame('city')}>整天概覽</button>
+            <button type="button" className={dark ? 'is-on' : ''} aria-pressed={dark} data-testid="dark-map" onClick={toggleDark}>暗色地圖</button>
           </>
         ) : (
           <>
             <button type="button" className={frame === 'city' ? 'is-on' : ''} onClick={() => { setFrame('city'); setFocusDate(null); }}>清邁市區</button>
             <button type="button" className={frame === 'all' ? 'is-on' : ''} onClick={() => { setFrame('all'); setFocusDate(null); }}>含一日遊與航線</button>
+            <button type="button" className={dark ? 'is-on' : ''} aria-pressed={dark} data-testid="dark-map" onClick={toggleDark}>暗色地圖</button>
           </>
         )}
       </div>
@@ -368,7 +387,7 @@ export function MapPanel({ activities, segments, days = [], day, scope, onScope,
           <span><i className="swatch old" />2026 未列</span>
         </div>
       ) : null}
-      <div className="map-canvas" ref={holder} data-testid="map" />
+      <div className={dark ? 'map-canvas is-dark' : 'map-canvas'} ref={holder} data-testid="map" />
       <section className="leg-panel">
         <button type="button" className="leg-toggle" aria-expanded={legsOpen} onClick={() => setLegsOpen((open) => !open)}>
           交通明細 {legsOpen ? '收合' : '展開'}
