@@ -1,0 +1,2773 @@
+{
+  "version": 1,
+  "revision": "2026-12-10a",
+  "meta": {
+    "id": "trip-2026-chiangmai",
+    "name": "2026 清邁獨旅",
+    "destinations": "清邁夜市區、古城、尼曼；清萊、大象保護區、茵他儂",
+    "travelers": 1,
+    "nights": 7,
+    "startDate": "2026-12-23",
+    "endDate": "2026-12-31"
+  },
+  "packingNote": "價格來自 2026-12-08 的分享文，多數未核對。勾選存在這個瀏覽器。含肉製品不要帶回台灣。",
+  "days": [
+    {
+      "id": "day-20261223",
+      "date": "2026-12-23",
+      "timezone": "Asia/Bangkok",
+      "title": "晚班抵達",
+      "city": "清邁",
+      "glyph": "depart",
+      "glyphLabel": "起飛與入住",
+      "summary": "AirAsia 18:55 台北起飛，22:00 到清邁，入住夜市區。"
+    },
+    {
+      "id": "day-20261224",
+      "date": "2026-12-24",
+      "timezone": "Asia/Bangkok",
+      "title": "山麓與尼曼",
+      "city": "清邁",
+      "glyph": "temple",
+      "glyphLabel": "寺廟與尼曼",
+      "summary": "補眠後去悟孟寺、班康瓦、咖哩麵與帕拉寺，傍晚在尼曼。"
+    },
+    {
+      "id": "day-20261225",
+      "date": "2026-12-25",
+      "timezone": "Asia/Bangkok",
+      "title": "清萊一日",
+      "city": "清萊",
+      "glyph": "temple",
+      "glyphLabel": "白廟藍廟黑屋",
+      "summary": "拼團走白廟、黑屋、藍廟，晚上北門夜市與爵士。"
+    },
+    {
+      "id": "day-20261226",
+      "date": "2026-12-26",
+      "timezone": "Asia/Bangkok",
+      "title": "大象與夜市",
+      "city": "清邁",
+      "glyph": "elephant",
+      "glyphLabel": "大象",
+      "summary": "真心市集早市，午後大象觀察，晚上 Wua Lai。"
+    },
+    {
+      "id": "day-20261227",
+      "date": "2026-12-27",
+      "timezone": "Asia/Bangkok",
+      "title": "茵他儂",
+      "city": "清邁",
+      "glyph": "peak",
+      "glyphLabel": "山與夜市",
+      "summary": "茵他儂一日團，回程接週日步行街。"
+    },
+    {
+      "id": "day-20261228",
+      "date": "2026-12-28",
+      "timezone": "Asia/Bangkok",
+      "title": "上班後古城",
+      "city": "清邁",
+      "glyph": "work",
+      "glyphLabel": "遠端上班",
+      "summary": "08:00–17:00 鎖定。晚上 Kiti Panit 與調酒。"
+    },
+    {
+      "id": "day-20261229",
+      "date": "2026-12-29",
+      "timezone": "Asia/Bangkok",
+      "title": "上班後河畔",
+      "city": "清邁",
+      "glyph": "work",
+      "glyphLabel": "遠端上班",
+      "summary": "08:00–17:00 鎖定。晚上 Ekachan，可改 Belén。"
+    },
+    {
+      "id": "day-20261230",
+      "date": "2026-12-30",
+      "timezone": "Asia/Bangkok",
+      "title": "退房與機場",
+      "city": "清邁",
+      "glyph": "work",
+      "glyphLabel": "上班與起飛",
+      "summary": "中午退房寄行李，下午在 Punspace 上班，深夜去機場。"
+    },
+    {
+      "id": "day-20261231",
+      "date": "2026-12-31",
+      "timezone": "Asia/Bangkok",
+      "title": "回到台北",
+      "city": "台北",
+      "glyph": "home",
+      "glyphLabel": "降落",
+      "summary": "01:40 由清邁起飛，06:15 到台北。"
+    }
+  ],
+  "places": [
+    {
+      "id": "place-hotel",
+      "name": "杜昂塔灣酒店 Duangtawan Hotel",
+      "address": "132 Loy Kroh Rd, Chang Khlan, Chiang Mai 50100",
+      "hours": "官網：14:00 後入住、12:00 退房；可寄放行李",
+      "note": "已訂。夜市區。清單座標標為約略。官網寫機場專車每人每趟 150 泰銖，出發前向櫃台確認。",
+      "lat": 18.78374,
+      "lng": 98.99915,
+      "kind": "lodging"
+    },
+    {
+      "id": "place-tpe",
+      "name": "台北桃園機場 TPE",
+      "address": "台灣桃園國際機場",
+      "hours": "",
+      "note": "去程出發、回程抵達。 Nominatim：臺灣桃園國際機場",
+      "lat": 25.0793174,
+      "lng": 121.2345977,
+      "kind": "hub"
+    },
+    {
+      "id": "place-cnx",
+      "name": "清邁國際機場 CNX",
+      "address": "Chiang Mai International Airport",
+      "hours": "",
+      "note": "國際線。 Nominatim：ท่าอากาศยานนานาชาติเชียงใหม่",
+      "lat": 18.7689889,
+      "lng": 98.9681227,
+      "kind": "hub"
+    },
+    {
+      "id": "place-wat-umong",
+      "name": "悟孟寺 Wat Umong",
+      "address": "135 Suthep, Chiang Mai",
+      "hours": "每日 04:00–20:00",
+      "note": "林間隧道古寺。進殿脫鞋、遮肩遮膝。 Nominatim：วัดอุโมงค์(สวนพุทธรรม)",
+      "lat": 18.7831026,
+      "lng": 98.9525787,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-baan-kang-wat",
+      "name": "班康瓦藝術村 Baan Kang Wat",
+      "address": "191–197 Soi Wat Umong",
+      "hours": "週二至週日 10:00–18:00；週一休",
+      "note": "12/24 週四有開。村內 Graph Cafe 分店週一休。 Nominatim：Baan Kang Wat",
+      "lat": 18.7767499,
+      "lng": 98.9482643,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-khao-soi-mae-sai",
+      "name": "Khao Soi Mae Sai",
+      "address": "昌普｜29/1 Ratchaphruek Rd",
+      "hours": "週一至六 08:00–16:00；週日休",
+      "note": "泰北咖哩麵 12/24 午餐（已排） 座標來源：exa/Google",
+      "lat": 18.799599,
+      "lng": 98.975213,
+      "kind": "food"
+    },
+    {
+      "id": "place-wat-pha-lat",
+      "name": "帕拉寺 Wat Pha Lat",
+      "address": "Ban Huay Pha Lat 101, Sriwichai Alley",
+      "hours": "每日 06:00–17:30",
+      "note": "素貼山森林溪畔。雨天可改回市區。 Nominatim：วัดผาลาด",
+      "lat": 18.799226,
+      "lng": 98.934002,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-one-nimman",
+      "name": "One Nimman",
+      "address": "1 Nimmanhaemin Rd, Suthep",
+      "hours": "分享文寫 11:00–22:00（未核到）；PANPURI 週一至五 11:00–21:00、週六日 11:00–22:00（官方）",
+      "note": "文創與 PANPURI。座標沿用購物清單。",
+      "lat": 18.7999,
+      "lng": 98.96756,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-white-temple",
+      "name": "白廟 Wat Rong Khun",
+      "address": "Chiang Rai",
+      "hours": "週一至週五 08:00–17:00",
+      "note": "行程頁引述 2026 年起外國人門票 200 泰銖。服裝過肩過膝。 Nominatim：วัดร่องขุ่น",
+      "lat": 19.8238794,
+      "lng": 99.7628959,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-baan-dam",
+      "name": "黑屋博物館 Baan Dam Museum",
+      "address": "Chiang Rai",
+      "hours": "09:00–17:00（常見午休暫停售票）",
+      "note": "行程頁引述門票 80 泰銖。 Nominatim：บ้านดำ",
+      "lat": 19.9911504,
+      "lng": 99.8611152,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-blue-temple",
+      "name": "藍廟 Wat Rong Suea Ten",
+      "address": "Chiang Rai",
+      "hours": "每日 07:00–20:00",
+      "note": "行程頁寫免費入場。 Nominatim：วัดร่องเสือเต้น",
+      "lat": 19.923357,
+      "lng": 99.8417552,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-chang-phuak",
+      "name": "北門夜市 Chang Phuak",
+      "address": "ช้างเผือก門前",
+      "hours": "每日 17:00–00:00",
+      "note": "座標是城門，夜市在門前。 Nominatim：ประตูช้างเผือก。夜市在門前，這是城門不是攤位中心",
+      "lat": 18.7954331,
+      "lng": 98.9865942,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-north-gate-jazz",
+      "name": "North Gate Jazz Co-Op",
+      "address": "95/1-2 Sri Phum Road",
+      "hours": "店家 IG 寫每日 19:30–01:00；主場常見約 20:30",
+      "note": "分享文的 91/1-2 已改以 95/1-2 為準。 Nominatim：North Gate Jazz Co-op",
+      "lat": 18.7951915,
+      "lng": 98.9870026,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-jing-jai",
+      "name": "真心市集 Jing Jai Market",
+      "address": "46 Atsadathon Rd",
+      "hours": "週末農夫市集 06:30–15:00",
+      "note": "12/26 週六。 Nominatim：Jing Jai Market",
+      "lat": 18.8080998,
+      "lng": 98.9949021,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-enp",
+      "name": "Elephant Nature Park",
+      "address": "Mae Taeng",
+      "hours": "午後場接送約 12:00–12:30",
+      "note": "不騎、不表演、不強迫共浴。官網午後場 2,500 泰銖／人。 Nominatim：Elephant Nature Park",
+      "lat": 19.214683,
+      "lng": 98.8616387,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-euang-kam-sai",
+      "name": "Euang Kam Sai",
+      "address": "南門 Wua Lai｜185/3 Wua Lai Rd",
+      "hours": "每日 11:00–21:00",
+      "note": "Khao Bai、北泰咖哩牛腩（使用者貼文） 12/26 18:15（週六夜市前） 座標來源：OSM",
+      "lat": 18.77158,
+      "lng": 98.98023,
+      "kind": "food"
+    },
+    {
+      "id": "place-wua-lai-market",
+      "name": "週六南門夜市 Wua Lai",
+      "address": "69 Wua Lai Rd",
+      "hours": "週六 17:00–22:00",
+      "note": "府／市政資料寫到 22:00。銀器街在同一條路。 Nominatim：ถนนคนเดินวัวลาย",
+      "lat": 18.7809054,
+      "lng": 98.9878863,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-inthanon",
+      "name": "茵他儂國王皇后雙塔",
+      "address": "Doi Inthanon",
+      "hours": "Ang Ka 棧道每日 06:00–18:00",
+      "note": "Ang Ka 木棧道沒有查到單獨座標，不另標。山頂清晨很冷。 Nominatim：พระมหาธาตุนภเมทนีดล",
+      "lat": 18.5521285,
+      "lng": 98.4798377,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-tha-phae",
+      "name": "塔佩門／週日步行街",
+      "address": "Ratchadamnoen Rd，ประตูท่าแพ",
+      "hours": "週日 17:00–22:30",
+      "note": "座標是塔佩門，步行街從這裡往西。 Nominatim：ประตูท่าแพ",
+      "lat": 18.7877625,
+      "lng": 98.9932697,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-wat-chedi-luang",
+      "name": "契迪龍寺 Wat Chedi Luang",
+      "address": "103 Prapokklao Rd",
+      "hours": "常見開到約 22:00，殿內可能較早關",
+      "note": "12/27 沿週日步行街看夜燈大塔。清邁府官網曾寫 08:00–17:00。 Nominatim：วัดเจดีย์หลวงวรวิหาร",
+      "lat": 18.7871427,
+      "lng": 98.986784,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-wat-phra-singh",
+      "name": "帕辛寺 Wat Phra Singh",
+      "address": "2 Samlarn Rd",
+      "hours": "週日殿內時間各來源不一致",
+      "note": "先看外觀，以現場為準。 Nominatim：วัดพระสิงห์",
+      "lat": 18.7882068,
+      "lng": 98.9813773,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-roti-pa-day-rotee-pa-day",
+      "name": "Roti Pa Day（Rotee Pa Day）",
+      "address": "塔佩門｜Wat Mahawan 前，Tha Phae Rd Soi 4",
+      "hours": "每日 18:30–00:00；只收現金",
+      "note": "椰子油煎 Roti 12/27 21:15 選配 座標來源：exa/Google",
+      "lat": 18.788053,
+      "lng": 98.995894,
+      "kind": "food"
+    },
+    {
+      "id": "place-kiti-panit",
+      "name": "Kiti Panit",
+      "address": "塔佩路｜19 Tha Phae Rd",
+      "hours": "每日 11:30–15:00、17:00–21:30",
+      "note": "蘭納老宅 12/28 晚餐（已排） 座標來源：OSM",
+      "lat": 18.78797,
+      "lng": 99.0005,
+      "kind": "food"
+    },
+    {
+      "id": "place-white-rabbit",
+      "name": "The White Rabbit",
+      "address": "古城老宅，พระปกเกล้า一帶",
+      "hours": "每日 18:00–00:00",
+      "note": "隱密系調酒。 Photon／OSM：White Rabbit，ถนนพระปกเกล้า",
+      "lat": 18.7943597,
+      "lng": 98.9870801,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-ekachan-the-ethnic-thai-cuisine",
+      "name": "Ekachan The Ethnic Thai Cuisine",
+      "address": "夜市區｜95 Charoenprathet Rd",
+      "hours": "每日 11:00–15:00、17:00–22:00（週四 12:30–15:00、17:00–21:30）",
+      "note": "民族風泰菜 12/29 晚餐（已排） 座標來源：exa/Google",
+      "lat": 18.7832,
+      "lng": 99.003532,
+      "kind": "food"
+    },
+    {
+      "id": "place-belen-by-paulo-airaudo",
+      "name": "Belén by Paulo Airaudo",
+      "address": "夜市區｜2F InterContinental The Mae Ping, 153 Sridonchai Rd",
+      "hours": "17:30–23:00；週三休",
+      "note": "歐陸當代 chef's counter 18 席，需提前訂位；山羊起司 flan 12/28 或 12/29 選配（自行訂位） 座標來源：exa/Google",
+      "lat": 18.782732,
+      "lng": 98.997793,
+      "kind": "food"
+    },
+    {
+      "id": "place-nophaburi",
+      "name": "Nophaburi Bar",
+      "address": "古城 Samlaan 路",
+      "hours": "週二 18:00–00:00；週三休",
+      "note": "吧台。 Nominatim：Nophaburi Bar",
+      "lat": 18.7832579,
+      "lng": 98.9818219,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-punspace",
+      "name": "Punspace Tha Phae Gate",
+      "address": "塔佩門內 Ratchadamnoen 路 4 巷",
+      "hours": "官網：週一至週六 09:00–18:00",
+      "note": "日票約 289 泰銖起出自 Time Out，官網價目本次未讀出。 Overpass：Punspace Tha Phae Gate，ถนนราชดำเนิน ซอย 4",
+      "lat": 18.78663,
+      "lng": 98.99134,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-story106",
+      "name": "The Story 106",
+      "address": "塔佩路 200–202",
+      "hours": "地圖列表約 08:00–21:00，官網未列",
+      "note": "12/30 下午較近的備選。日票未核到。 Nominatim：The Story",
+      "lat": 18.7876342,
+      "lng": 98.9982798,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-heartwork",
+      "name": "Heartwork the Sharing Space",
+      "address": "Kampangdin 路 196",
+      "hours": "Time Out：週一至週六 09:00–17:30；週日休",
+      "note": "日票從 90 泰銖起（Time Out）。17:00 後緩衝短。 Nominatim：Heartwork the Sharing Space",
+      "lat": 18.7776871,
+      "lng": 98.995543,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-anusarn",
+      "name": "阿努薩夜市 Anusarn Market",
+      "address": "Chang Khlan",
+      "hours": "每日約 17:00–23:00",
+      "note": "距飯店步行約 3 分鐘。 Nominatim：Anusarn Market",
+      "lat": 18.7828969,
+      "lng": 99.0005561,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-night-bazaar",
+      "name": "清邁夜市 Night Bazaar",
+      "address": "Changklan Rd",
+      "hours": "常見約 17:00–23:00",
+      "note": "踩出飯店即到。分享文寫到 24:00，未獲一致確認。 Nominatim：ถนนช้างคลาน",
+      "lat": 18.7855278,
+      "lng": 99.0005876,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-guay-jub-chang-moi-tat-mai",
+      "name": "Guay Jub Chang Moi Tat Mai",
+      "address": "古城東｜99/11-12 Chang Moi Tat Mai Rd",
+      "hours": "每日 10:00–15:00",
+      "note": "粿汁（胡椒湯捲米粿條） 12/26 10:30 選配 座標來源：OSM（店名通用，約略）",
+      "lat": 18.79003,
+      "lng": 98.99866,
+      "kind": "food"
+    },
+    {
+      "id": "place-big-c-market-pantip",
+      "name": "Big C Market Pantip",
+      "address": "夜市區｜152/1 Changklan Rd",
+      "hours": "每日 09:00–24:00（多個地圖來源；CMHY 寫到 23:00）",
+      "note": "離飯店最近，約 0.2 km 12/28、12/29 晚上選配 座標來源：exa/Google",
+      "lat": 18.781963,
+      "lng": 98.999712,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-fah-loi",
+      "name": "Fah Lanna Massage Loy Kroh",
+      "address": "163 Loi Kroh Rd",
+      "hours": "官網每日 12:00–21:00",
+      "note": "飯店附近，步行約 3–5 分鐘。 Photon／OSM：Fah Lanna，ถนนลอยเคราะห์",
+      "lat": 18.7839781,
+      "lng": 99.002634,
+      "kind": "attraction"
+    }
+  ],
+  "activities": [
+    {
+      "id": "act-flight-out",
+      "dayId": "day-20261223",
+      "date": "2026-12-23",
+      "start": "18:55",
+      "durationMin": 40,
+      "timezone": "Asia/Taipei",
+      "category": "transport",
+      "name": "AirAsia 起飛",
+      "placeId": "place-tpe",
+      "locked": true,
+      "optional": false,
+      "timeTentative": false,
+      "cost": {
+        "amount": null,
+        "currency": "THB",
+        "scope": "person",
+        "status": "unconfirmed",
+        "note": "已訂，票價不記入"
+      },
+      "transport": {
+        "mode": "flight",
+        "fromPlaceId": "place-tpe",
+        "toPlaceId": "place-cnx",
+        "icons": [
+          "flight"
+        ]
+      },
+      "film": null,
+      "notes": "已訂。TPE 18:55 → CNX 22:00。票價、票號、座位不記入。這 40 分鐘是起飛時段，不是飛行時間。"
+    },
+    {
+      "id": "act-arrive",
+      "dayId": "day-20261223",
+      "date": "2026-12-23",
+      "start": "22:00",
+      "durationMin": 30,
+      "timezone": "Asia/Bangkok",
+      "category": "transport",
+      "name": "抵達清邁機場",
+      "placeId": "place-cnx",
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "入境、取行李。"
+    },
+    {
+      "id": "act-transfer-in",
+      "dayId": "day-20261223",
+      "date": "2026-12-23",
+      "start": "22:30",
+      "durationMin": 25,
+      "timezone": "Asia/Bangkok",
+      "category": "transport",
+      "name": "前往飯店",
+      "placeId": null,
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "grab",
+        "fromPlaceId": "place-cnx",
+        "toPlaceId": "place-hotel",
+        "icons": [
+          "grab"
+        ]
+      },
+      "film": null,
+      "notes": "約 5–6 公里、約 15 分鐘。可叫 Grab，或問飯店機場專車（官網寫每人每趟 150 泰銖）。Grab 車資未查到，不估算。"
+    },
+    {
+      "id": "act-checkin",
+      "dayId": "day-20261223",
+      "date": "2026-12-23",
+      "start": "23:00",
+      "durationMin": 30,
+      "timezone": "Asia/Bangkok",
+      "category": "lodging",
+      "name": "入住杜昂塔灣酒店",
+      "placeId": "place-hotel",
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": {
+        "amount": null,
+        "currency": "THB",
+        "scope": "person",
+        "status": "unconfirmed",
+        "note": "已訂，房價與房號不記入"
+      },
+      "transport": null,
+      "film": null,
+      "notes": "已訂。金額與房號不記入。"
+    },
+    {
+      "id": "act-snack-23",
+      "dayId": "day-20261223",
+      "date": "2026-12-23",
+      "start": "23:40",
+      "durationMin": 40,
+      "timezone": "Asia/Bangkok",
+      "category": "food",
+      "name": "選配：夜市或阿努薩消夜",
+      "placeId": "place-night-bazaar",
+      "locked": false,
+      "optional": true,
+      "timeTentative": false,
+      "cost": {
+        "amount": null,
+        "currency": "THB",
+        "scope": "person",
+        "status": "unconfirmed",
+        "note": "餐費未查到，不估算"
+      },
+      "transport": null,
+      "film": null,
+      "notes": "出關若已晚、攤位要收了，就在飯店解決。"
+    },
+    {
+      "id": "act-breakfast-24",
+      "dayId": "day-20261224",
+      "date": "2026-12-24",
+      "start": "09:30",
+      "durationMin": 35,
+      "timezone": "Asia/Bangkok",
+      "category": "food",
+      "name": "在飯店補眠、吃早餐",
+      "placeId": "place-hotel",
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": {
+        "amount": null,
+        "currency": "THB",
+        "scope": "person",
+        "status": "unconfirmed",
+        "note": "早餐是否含在房價裡，未記入"
+      },
+      "transport": null,
+      "film": null,
+      "notes": "昨夜 22:00 落地，這天不趕早。"
+    },
+    {
+      "id": "act-go-umong",
+      "dayId": "day-20261224",
+      "date": "2026-12-24",
+      "start": "10:05",
+      "durationMin": 25,
+      "timezone": "Asia/Bangkok",
+      "category": "transport",
+      "name": "前往悟孟寺",
+      "placeId": null,
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "grab",
+        "fromPlaceId": "place-hotel",
+        "toPlaceId": "place-wat-umong",
+        "icons": [
+          "grab"
+        ]
+      },
+      "film": null,
+      "notes": "約 6–7 公里、20–25 分鐘，行程頁估算。"
+    },
+    {
+      "id": "act-umong",
+      "dayId": "day-20261224",
+      "date": "2026-12-24",
+      "start": "10:30",
+      "durationMin": 50,
+      "timezone": "Asia/Bangkok",
+      "category": "attraction",
+      "name": "悟孟寺 Wat Umong",
+      "placeId": "place-wat-umong",
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "穿長褲或長裙、遮肩、進殿脫鞋。不要用腳指佛像，也不要摸小孩的頭。"
+    },
+    {
+      "id": "act-go-baan",
+      "dayId": "day-20261224",
+      "date": "2026-12-24",
+      "start": "11:20",
+      "durationMin": 10,
+      "timezone": "Asia/Bangkok",
+      "category": "transport",
+      "name": "前往班康瓦",
+      "placeId": null,
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "grab",
+        "fromPlaceId": "place-wat-umong",
+        "toPlaceId": "place-baan-kang-wat",
+        "icons": [
+          "grab"
+        ]
+      },
+      "film": null,
+      "notes": "距悟孟寺約 1.5 公里。"
+    },
+    {
+      "id": "act-baan",
+      "dayId": "day-20261224",
+      "date": "2026-12-24",
+      "start": "11:30",
+      "durationMin": 60,
+      "timezone": "Asia/Bangkok",
+      "category": "attraction",
+      "name": "班康瓦藝術村",
+      "placeId": "place-baan-kang-wat",
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "週四有開。可在村裡的 Graph Cafe 分店喝一杯。"
+    },
+    {
+      "id": "act-go-khaosoi",
+      "dayId": "day-20261224",
+      "date": "2026-12-24",
+      "start": "12:30",
+      "durationMin": 15,
+      "timezone": "Asia/Bangkok",
+      "category": "transport",
+      "name": "前往 Khao Soi Mae Sai",
+      "placeId": null,
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "grab",
+        "fromPlaceId": "place-baan-kang-wat",
+        "toPlaceId": "place-khao-soi-mae-sai",
+        "icons": [
+          "grab"
+        ]
+      },
+      "film": null,
+      "notes": "約 5 公里、15 分鐘，行程頁估算。"
+    },
+    {
+      "id": "act-khaosoi",
+      "dayId": "day-20261224",
+      "date": "2026-12-24",
+      "start": "12:45",
+      "durationMin": 75,
+      "timezone": "Asia/Bangkok",
+      "category": "food",
+      "name": "午餐：Khao Soi Mae Sai",
+      "placeId": "place-khao-soi-mae-sai",
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": {
+        "amount": null,
+        "currency": "THB",
+        "scope": "person",
+        "status": "unconfirmed",
+        "note": "餐費未查到，不估算"
+      },
+      "transport": null,
+      "film": null,
+      "notes": "米其林必比登。週一至六 08:00–16:00，週四有開。單人翻桌快。"
+    },
+    {
+      "id": "act-go-phalat",
+      "dayId": "day-20261224",
+      "date": "2026-12-24",
+      "start": "14:00",
+      "durationMin": 20,
+      "timezone": "Asia/Bangkok",
+      "category": "transport",
+      "name": "前往帕拉寺",
+      "placeId": null,
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "grab",
+        "fromPlaceId": "place-khao-soi-mae-sai",
+        "toPlaceId": "place-wat-pha-lat",
+        "icons": [
+          "grab"
+        ]
+      },
+      "film": null,
+      "notes": "往西約 7–8 公里、20–25 分鐘，行程頁估算。"
+    },
+    {
+      "id": "act-phalat",
+      "dayId": "day-20261224",
+      "date": "2026-12-24",
+      "start": "14:20",
+      "durationMin": 110,
+      "timezone": "Asia/Bangkok",
+      "category": "attraction",
+      "name": "帕拉寺 Wat Pha Lat",
+      "placeId": "place-wat-pha-lat",
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "本日不加雙龍寺，以免擠掉下山按摩。雨天或累了可改回市區。"
+    },
+    {
+      "id": "act-go-nimman",
+      "dayId": "day-20261224",
+      "date": "2026-12-24",
+      "start": "16:10",
+      "durationMin": 20,
+      "timezone": "Asia/Bangkok",
+      "category": "transport",
+      "name": "前往尼曼",
+      "placeId": null,
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "grab",
+        "fromPlaceId": "place-wat-pha-lat",
+        "toPlaceId": "place-one-nimman",
+        "icons": [
+          "grab"
+        ]
+      },
+      "film": null,
+      "notes": "Let’s Relax Nimman Soi 3 沒有查到可靠座標，這段先畫到 One Nimman。下山約 6 公里。"
+    },
+    {
+      "id": "act-massage-24",
+      "dayId": "day-20261224",
+      "date": "2026-12-24",
+      "start": "16:30",
+      "durationMin": 90,
+      "timezone": "Asia/Bangkok",
+      "category": "other",
+      "name": "Let’s Relax Spa（尼曼 3 巷，90 分鐘）",
+      "placeId": null,
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": {
+        "amount": null,
+        "currency": "THB",
+        "scope": "person",
+        "status": "unconfirmed",
+        "note": "按摩價格未查到，不估算"
+      },
+      "transport": null,
+      "film": null,
+      "notes": "每日 10:00–00:00。須至少提前 24 小時預約。店的座標未查到，地圖不標。"
+    },
+    {
+      "id": "act-dinner-24",
+      "dayId": "day-20261224",
+      "date": "2026-12-24",
+      "start": "19:00",
+      "durationMin": 80,
+      "timezone": "Asia/Bangkok",
+      "category": "food",
+      "name": "晚餐：Tong Tem Toh",
+      "placeId": null,
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": {
+        "amount": null,
+        "currency": "THB",
+        "scope": "person",
+        "status": "unconfirmed",
+        "note": "餐費未查到，不估算"
+      },
+      "transport": null,
+      "film": null,
+      "notes": "每日 08:00–23:00，建議 18:00 前或 20:00 後到。座標未查到，地圖不標。"
+    },
+    {
+      "id": "act-one-nimman",
+      "dayId": "day-20261224",
+      "date": "2026-12-24",
+      "start": "20:20",
+      "durationMin": 40,
+      "timezone": "Asia/Bangkok",
+      "category": "attraction",
+      "name": "One Nimman 順路看 PANPURI",
+      "placeId": "place-one-nimman",
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "週四 PANPURI 21:00 打烊。白色市集週四至週日傍晚開攤，以現場為準。"
+    },
+    {
+      "id": "act-back-24",
+      "dayId": "day-20261224",
+      "date": "2026-12-24",
+      "start": "21:05",
+      "durationMin": 25,
+      "timezone": "Asia/Bangkok",
+      "category": "transport",
+      "name": "回飯店",
+      "placeId": null,
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "grab",
+        "fromPlaceId": "place-one-nimman",
+        "toPlaceId": "place-hotel",
+        "icons": [
+          "grab"
+        ]
+      },
+      "film": null,
+      "notes": "約 5 公里。聖誕週尼曼路晚上易塞。"
+    },
+    {
+      "id": "act-bar-24",
+      "dayId": "day-20261224",
+      "date": "2026-12-24",
+      "start": "21:00",
+      "durationMin": 50,
+      "timezone": "Asia/Bangkok",
+      "category": "attraction",
+      "name": "選配：The Continental Bar",
+      "placeId": null,
+      "locked": false,
+      "optional": true,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "每日 18:30–00:00。座標未查到。想早回就省略。"
+    },
+    {
+      "id": "act-go-white",
+      "dayId": "day-20261225",
+      "date": "2026-12-25",
+      "start": "07:00",
+      "durationMin": 210,
+      "timezone": "Asia/Bangkok",
+      "category": "transport",
+      "name": "清萊拼團出發",
+      "placeId": null,
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": {
+        "amount": 1007,
+        "currency": "TWD",
+        "scope": "person",
+        "status": "quoted",
+        "note": "2026-11-25 KKday 繁中列表頁每人起價。方案與日期會變，尚未下訂。"
+      },
+      "transport": {
+        "mode": "drive",
+        "fromPlaceId": "place-hotel",
+        "toPlaceId": "place-white-temple",
+        "icons": [
+          "drive"
+        ]
+      },
+      "film": null,
+      "notes": "首選 KKday 含白廟、黑屋、藍廟的方案，約 12–13 小時，07:00–07:30 接。最少 2 人成團。單程約 190 公里、3–3.5 小時，時間是行程頁估算。"
+    },
+    {
+      "id": "act-white",
+      "dayId": "day-20261225",
+      "date": "2026-12-25",
+      "start": "10:30",
+      "durationMin": 140,
+      "timezone": "Asia/Bangkok",
+      "category": "attraction",
+      "name": "白廟 Wat Rong Khun",
+      "placeId": "place-white-temple",
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": {
+        "amount": 200,
+        "currency": "THB",
+        "scope": "person",
+        "status": "quoted",
+        "note": "行程頁引述 2026 年起外國人門票 200 泰銖（含藝術洞穴）。本次未再向售票處核對。"
+      },
+      "transport": null,
+      "film": null,
+      "notes": "上午光線較好。聖誕人潮多。"
+    },
+    {
+      "id": "act-go-black",
+      "dayId": "day-20261225",
+      "date": "2026-12-25",
+      "start": "12:50",
+      "durationMin": 40,
+      "timezone": "Asia/Bangkok",
+      "category": "transport",
+      "name": "前往黑屋",
+      "placeId": null,
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "drive",
+        "fromPlaceId": "place-white-temple",
+        "toPlaceId": "place-baan-dam",
+        "icons": [
+          "drive"
+        ]
+      },
+      "film": null,
+      "notes": "距白廟約 25 公里、35 分鐘，行程頁估算。"
+    },
+    {
+      "id": "act-black",
+      "dayId": "day-20261225",
+      "date": "2026-12-25",
+      "start": "13:30",
+      "durationMin": 90,
+      "timezone": "Asia/Bangkok",
+      "category": "attraction",
+      "name": "黑屋博物館",
+      "placeId": "place-baan-dam",
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": {
+        "amount": 80,
+        "currency": "THB",
+        "scope": "person",
+        "status": "quoted",
+        "note": "行程頁引述門票 80 泰銖。本次未再核對。"
+      },
+      "transport": null,
+      "film": null,
+      "notes": "排午後，避開常見的午休停售。"
+    },
+    {
+      "id": "act-go-blue",
+      "dayId": "day-20261225",
+      "date": "2026-12-25",
+      "start": "15:00",
+      "durationMin": 20,
+      "timezone": "Asia/Bangkok",
+      "category": "transport",
+      "name": "前往藍廟",
+      "placeId": null,
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "drive",
+        "fromPlaceId": "place-baan-dam",
+        "toPlaceId": "place-blue-temple",
+        "icons": [
+          "drive"
+        ]
+      },
+      "film": null,
+      "notes": "約 10 公里、20 分鐘，行程頁估算。"
+    },
+    {
+      "id": "act-blue",
+      "dayId": "day-20261225",
+      "date": "2026-12-25",
+      "start": "15:20",
+      "durationMin": 80,
+      "timezone": "Asia/Bangkok",
+      "category": "attraction",
+      "name": "藍廟 Wat Rong Suea Ten",
+      "placeId": "place-blue-temple",
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": {
+        "amount": 0,
+        "currency": "THB",
+        "scope": "person",
+        "status": "official",
+        "note": "行程頁寫免費入場。"
+      },
+      "transport": null,
+      "film": null,
+      "notes": "傍晚光線較飽。"
+    },
+    {
+      "id": "act-back-25",
+      "dayId": "day-20261225",
+      "date": "2026-12-25",
+      "start": "16:40",
+      "durationMin": 200,
+      "timezone": "Asia/Bangkok",
+      "category": "transport",
+      "name": "拼團返回清邁北門",
+      "placeId": null,
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "drive",
+        "fromPlaceId": "place-blue-temple",
+        "toPlaceId": "place-chang-phuak",
+        "icons": [
+          "drive"
+        ]
+      },
+      "film": null,
+      "notes": "回程若塞車，晚餐改吃夜市。車程是行程頁估算，不是即時路況。"
+    },
+    {
+      "id": "act-north-market",
+      "dayId": "day-20261225",
+      "date": "2026-12-25",
+      "start": "20:00",
+      "durationMin": 70,
+      "timezone": "Asia/Bangkok",
+      "category": "food",
+      "name": "晚餐：北門夜市",
+      "placeId": "place-chang-phuak",
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": {
+        "amount": null,
+        "currency": "THB",
+        "scope": "person",
+        "status": "unconfirmed",
+        "note": "餐費未查到，不估算"
+      },
+      "transport": null,
+      "film": null,
+      "notes": "不訂正餐，回程延誤也吃得成。"
+    },
+    {
+      "id": "act-go-jazz",
+      "dayId": "day-20261225",
+      "date": "2026-12-25",
+      "start": "21:10",
+      "durationMin": 10,
+      "timezone": "Asia/Bangkok",
+      "category": "transport",
+      "name": "步行到爵士酒吧",
+      "placeId": null,
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "walk",
+        "fromPlaceId": "place-chang-phuak",
+        "toPlaceId": "place-north-gate-jazz",
+        "icons": [
+          "walk"
+        ]
+      },
+      "film": null,
+      "notes": "夜市旁約 2 分鐘。"
+    },
+    {
+      "id": "act-jazz",
+      "dayId": "day-20261225",
+      "date": "2026-12-25",
+      "start": "21:20",
+      "durationMin": 70,
+      "timezone": "Asia/Bangkok",
+      "category": "attraction",
+      "name": "North Gate Jazz Co-Op",
+      "placeId": "place-north-gate-jazz",
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "站在門邊聽就好。"
+    },
+    {
+      "id": "act-back-jazz",
+      "dayId": "day-20261225",
+      "date": "2026-12-25",
+      "start": "22:30",
+      "durationMin": 20,
+      "timezone": "Asia/Bangkok",
+      "category": "transport",
+      "name": "回飯店",
+      "placeId": null,
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "grab",
+        "fromPlaceId": "place-north-gate-jazz",
+        "toPlaceId": "place-hotel",
+        "icons": [
+          "grab"
+        ]
+      },
+      "film": null,
+      "notes": "約 12–15 分鐘。"
+    },
+    {
+      "id": "act-go-jingjai",
+      "dayId": "day-20261226",
+      "date": "2026-12-26",
+      "start": "07:30",
+      "durationMin": 15,
+      "timezone": "Asia/Bangkok",
+      "category": "transport",
+      "name": "前往真心市集",
+      "placeId": null,
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "grab",
+        "fromPlaceId": "place-hotel",
+        "toPlaceId": "place-jing-jai",
+        "icons": [
+          "grab"
+        ]
+      },
+      "film": null,
+      "notes": "約 4–4.5 公里、12–15 分鐘。"
+    },
+    {
+      "id": "act-jingjai",
+      "dayId": "day-20261226",
+      "date": "2026-12-26",
+      "start": "07:45",
+      "durationMin": 150,
+      "timezone": "Asia/Bangkok",
+      "category": "attraction",
+      "name": "真心市集早市與早餐",
+      "placeId": "place-jing-jai",
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": {
+        "amount": null,
+        "currency": "THB",
+        "scope": "person",
+        "status": "unconfirmed",
+        "note": "早餐預算未查到，不估算"
+      },
+      "transport": null,
+      "film": null,
+      "notes": "08:00 前人少一些。可看咖啡豆與手工小物。"
+    },
+    {
+      "id": "act-back-jingjai",
+      "dayId": "day-20261226",
+      "date": "2026-12-26",
+      "start": "10:15",
+      "durationMin": 15,
+      "timezone": "Asia/Bangkok",
+      "category": "transport",
+      "name": "回飯店",
+      "placeId": null,
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "grab",
+        "fromPlaceId": "place-jing-jai",
+        "toPlaceId": "place-hotel",
+        "icons": [
+          "grab"
+        ]
+      },
+      "film": null,
+      "notes": ""
+    },
+    {
+      "id": "act-rest-26",
+      "dayId": "day-20261226",
+      "date": "2026-12-26",
+      "start": "10:30",
+      "durationMin": 80,
+      "timezone": "Asia/Bangkok",
+      "category": "lodging",
+      "name": "回飯店小休",
+      "placeId": "place-hotel",
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "為下午出城留體力。選配粿汁見下一筆。也可改 Warorot 買乾貨，室內約到 18:00。"
+    },
+    {
+      "id": "act-guayjub",
+      "dayId": "day-20261226",
+      "date": "2026-12-26",
+      "start": "10:40",
+      "durationMin": 40,
+      "timezone": "Asia/Bangkok",
+      "category": "food",
+      "name": "選配：Guay Jub 粿汁",
+      "placeId": "place-guay-jub-chang-moi-tat-mai",
+      "locked": false,
+      "optional": true,
+      "timeTentative": false,
+      "cost": {
+        "amount": null,
+        "currency": "THB",
+        "scope": "person",
+        "status": "unconfirmed",
+        "note": "餐費未查到，不估算"
+      },
+      "transport": null,
+      "film": null,
+      "notes": "每日 10:00–15:00。早市吃過就只點一小碗。同一時段的另一選是 Lung Khajohn（週六有開），兩家擇一，不疊在時間軸上。"
+    },
+    {
+      "id": "act-go-enp",
+      "dayId": "day-20261226",
+      "date": "2026-12-26",
+      "start": "12:00",
+      "durationMin": 80,
+      "timezone": "Asia/Bangkok",
+      "category": "transport",
+      "name": "前往 Elephant Nature Park",
+      "placeId": null,
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "drive",
+        "fromPlaceId": "place-hotel",
+        "toPlaceId": "place-enp",
+        "icons": [
+          "drive"
+        ]
+      },
+      "film": null,
+      "notes": "官網午後場 12:00–12:30 飯店接送。車程是估算。KKday 同名頁只見早場，會跟市集衝突。"
+    },
+    {
+      "id": "act-enp",
+      "dayId": "day-20261226",
+      "date": "2026-12-26",
+      "start": "13:20",
+      "durationMin": 180,
+      "timezone": "Asia/Bangkok",
+      "category": "attraction",
+      "name": "大象自然公園午後觀察",
+      "placeId": "place-enp",
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": {
+        "amount": 2500,
+        "currency": "THB",
+        "scope": "person",
+        "status": "official",
+        "note": "官網午後場標價 2,500 泰銖／人。尚未完成預約。"
+      },
+      "transport": null,
+      "film": null,
+      "notes": "不騎乘、不表演、不強迫共浴。返程時間以預約確認。"
+    },
+    {
+      "id": "act-back-enp",
+      "dayId": "day-20261226",
+      "date": "2026-12-26",
+      "start": "16:20",
+      "durationMin": 80,
+      "timezone": "Asia/Bangkok",
+      "category": "transport",
+      "name": "返回飯店",
+      "placeId": null,
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "drive",
+        "fromPlaceId": "place-enp",
+        "toPlaceId": "place-hotel",
+        "icons": [
+          "drive"
+        ]
+      },
+      "film": null,
+      "notes": "返程是估算。若趕不上 18:15 的晚餐，直接去夜市吃小吃。"
+    },
+    {
+      "id": "act-go-euang",
+      "dayId": "day-20261226",
+      "date": "2026-12-26",
+      "start": "17:50",
+      "durationMin": 25,
+      "timezone": "Asia/Bangkok",
+      "category": "transport",
+      "name": "前往 Euang Kam Sai",
+      "placeId": null,
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "grab",
+        "fromPlaceId": "place-hotel",
+        "toPlaceId": "place-euang-kam-sai",
+        "icons": [
+          "grab"
+        ]
+      },
+      "film": null,
+      "notes": "在 Wua Lai Rd 上，距飯店約 2.4 公里。"
+    },
+    {
+      "id": "act-euang",
+      "dayId": "day-20261226",
+      "date": "2026-12-26",
+      "start": "18:15",
+      "durationMin": 40,
+      "timezone": "Asia/Bangkok",
+      "category": "food",
+      "name": "晚餐：Euang Kam Sai",
+      "placeId": "place-euang-kam-sai",
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": {
+        "amount": null,
+        "currency": "THB",
+        "scope": "person",
+        "status": "unconfirmed",
+        "note": "餐費未查到，不估算"
+      },
+      "transport": null,
+      "film": null,
+      "notes": "必比登，每日 11:00–21:00。先吃正餐，夜市只吃小點。"
+    },
+    {
+      "id": "act-go-wualai",
+      "dayId": "day-20261226",
+      "date": "2026-12-26",
+      "start": "18:55",
+      "durationMin": 10,
+      "timezone": "Asia/Bangkok",
+      "category": "transport",
+      "name": "走到週六夜市",
+      "placeId": null,
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "walk",
+        "fromPlaceId": "place-euang-kam-sai",
+        "toPlaceId": "place-wua-lai-market",
+        "icons": [
+          "walk"
+        ]
+      },
+      "film": null,
+      "notes": "同一條 Wua Lai Rd。"
+    },
+    {
+      "id": "act-wualai",
+      "dayId": "day-20261226",
+      "date": "2026-12-26",
+      "start": "19:05",
+      "durationMin": 100,
+      "timezone": "Asia/Bangkok",
+      "category": "attraction",
+      "name": "週六南門夜市",
+      "placeId": "place-wua-lai-market",
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "銀器、小吃。娃娃鼻通棒可能要排隊。以 22:00 收市為準。"
+    },
+    {
+      "id": "act-back-wualai",
+      "dayId": "day-20261226",
+      "date": "2026-12-26",
+      "start": "20:45",
+      "durationMin": 15,
+      "timezone": "Asia/Bangkok",
+      "category": "transport",
+      "name": "回飯店",
+      "placeId": null,
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "grab",
+        "fromPlaceId": "place-wua-lai-market",
+        "toPlaceId": "place-hotel",
+        "icons": [
+          "grab"
+        ]
+      },
+      "film": null,
+      "notes": ""
+    },
+    {
+      "id": "act-calm",
+      "dayId": "day-20261226",
+      "date": "2026-12-26",
+      "start": "21:05",
+      "durationMin": 70,
+      "timezone": "Asia/Bangkok",
+      "category": "other",
+      "name": "Calm Massage & Spa（Suriwong）",
+      "placeId": null,
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": {
+        "amount": null,
+        "currency": "THB",
+        "scope": "person",
+        "status": "unconfirmed",
+        "note": "按摩價格未查到，不估算"
+      },
+      "transport": null,
+      "film": null,
+      "notes": "每日 12:00–22:00。行程頁寫距飯店約 500–700 公尺。座標未查到，地圖不標。建議先預約。"
+    },
+    {
+      "id": "act-go-inthanon",
+      "dayId": "day-20261227",
+      "date": "2026-12-27",
+      "start": "07:30",
+      "durationMin": 150,
+      "timezone": "Asia/Bangkok",
+      "category": "transport",
+      "name": "茵他儂一日團出發",
+      "placeId": null,
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": {
+        "amount": 1287,
+        "currency": "TWD",
+        "scope": "person",
+        "status": "quoted",
+        "note": "2026-11-25 KKday 列表頁每人起價。尚未下訂，價格會變。"
+      },
+      "transport": {
+        "mode": "drive",
+        "fromPlaceId": "place-hotel",
+        "toPlaceId": "place-inthanon",
+        "icons": [
+          "drive"
+        ]
+      },
+      "film": null,
+      "notes": "單程約 100 公里、約 2 小時。建議 KKday 輕鬆一日遊，舊城、尼曼、夜市區可接，約 17:00 回到塔佩門。時間是行程頁估算。"
+    },
+    {
+      "id": "act-inthanon",
+      "dayId": "day-20261227",
+      "date": "2026-12-27",
+      "start": "10:00",
+      "durationMin": 300,
+      "timezone": "Asia/Bangkok",
+      "category": "attraction",
+      "name": "雙塔、Ang Ka 與瀑布",
+      "placeId": "place-inthanon",
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "Ang Ka 約 360 公尺平緩環線。山頂清晨 8–12°C，極端可到 0–4°C，帶防風外套。沒有 Ang Ka 的單獨座標。"
+    },
+    {
+      "id": "act-back-inthanon",
+      "dayId": "day-20261227",
+      "date": "2026-12-27",
+      "start": "15:00",
+      "durationMin": 120,
+      "timezone": "Asia/Bangkok",
+      "category": "transport",
+      "name": "返回塔佩門",
+      "placeId": null,
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "drive",
+        "fromPlaceId": "place-inthanon",
+        "toPlaceId": "place-tha-phae",
+        "icons": [
+          "drive"
+        ]
+      },
+      "film": null,
+      "notes": "請司機放到塔佩門，好接週日夜市。回程約 2 小時是估算。"
+    },
+    {
+      "id": "act-sunday",
+      "dayId": "day-20261227",
+      "date": "2026-12-27",
+      "start": "17:15",
+      "durationMin": 50,
+      "timezone": "Asia/Bangkok",
+      "category": "attraction",
+      "name": "週日步行街（塔佩門這一頭）",
+      "placeId": "place-tha-phae",
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "Ratchadamnoen Rd，週日 17:00–22:30。手作、木雕、雕刻皂、娃娃鼻通棒，記得問價。"
+    },
+    {
+      "id": "act-go-chedi",
+      "dayId": "day-20261227",
+      "date": "2026-12-27",
+      "start": "18:05",
+      "durationMin": 15,
+      "timezone": "Asia/Bangkok",
+      "category": "transport",
+      "name": "沿步行街到契迪龍寺",
+      "placeId": null,
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "walk",
+        "fromPlaceId": "place-tha-phae",
+        "toPlaceId": "place-wat-chedi-luang",
+        "icons": [
+          "walk"
+        ]
+      },
+      "film": null,
+      "notes": ""
+    },
+    {
+      "id": "act-chedi",
+      "dayId": "day-20261227",
+      "date": "2026-12-27",
+      "start": "18:20",
+      "durationMin": 30,
+      "timezone": "Asia/Bangkok",
+      "category": "attraction",
+      "name": "契迪龍寺夜燈",
+      "placeId": "place-wat-chedi-luang",
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "看大塔外觀。殿內可能較早關。"
+    },
+    {
+      "id": "act-go-singh",
+      "dayId": "day-20261227",
+      "date": "2026-12-27",
+      "start": "18:50",
+      "durationMin": 15,
+      "timezone": "Asia/Bangkok",
+      "category": "transport",
+      "name": "走到帕辛寺",
+      "placeId": null,
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "walk",
+        "fromPlaceId": "place-wat-chedi-luang",
+        "toPlaceId": "place-wat-phra-singh",
+        "icons": [
+          "walk"
+        ]
+      },
+      "film": null,
+      "notes": ""
+    },
+    {
+      "id": "act-singh",
+      "dayId": "day-20261227",
+      "date": "2026-12-27",
+      "start": "19:05",
+      "durationMin": 25,
+      "timezone": "Asia/Bangkok",
+      "category": "attraction",
+      "name": "帕辛寺外觀",
+      "placeId": "place-wat-phra-singh",
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "週日殿內時間以現場為準。"
+    },
+    {
+      "id": "act-back-sunday",
+      "dayId": "day-20261227",
+      "date": "2026-12-27",
+      "start": "19:30",
+      "durationMin": 20,
+      "timezone": "Asia/Bangkok",
+      "category": "transport",
+      "name": "走回飯店",
+      "placeId": null,
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "walk",
+        "fromPlaceId": "place-wat-phra-singh",
+        "toPlaceId": "place-hotel",
+        "icons": [
+          "walk"
+        ]
+      },
+      "film": null,
+      "notes": "塔佩門到飯店約 1 公里、步行 12–15 分鐘。"
+    },
+    {
+      "id": "act-roti",
+      "dayId": "day-20261227",
+      "date": "2026-12-27",
+      "start": "20:30",
+      "durationMin": 30,
+      "timezone": "Asia/Bangkok",
+      "category": "food",
+      "name": "選配：Roti Pa Day",
+      "placeId": "place-roti-pa-day-rotee-pa-day",
+      "locked": false,
+      "optional": true,
+      "timeTentative": false,
+      "cost": {
+        "amount": null,
+        "currency": "THB",
+        "scope": "person",
+        "status": "unconfirmed",
+        "note": "餐費未查到，不估算"
+      },
+      "transport": null,
+      "film": null,
+      "notes": "必比登，每日 18:30–00:00，只收現金。回程順路可當宵夜。MaHoRee 也在步行街旁，座標未查到，不另標。週日 Khao Soi Mae Sai、Lung Khajohn、Magnolia 都休。"
+    },
+    {
+      "id": "act-work-28",
+      "dayId": "day-20261228",
+      "date": "2026-12-28",
+      "start": "08:00",
+      "durationMin": 540,
+      "timezone": "Asia/Bangkok",
+      "category": "other",
+      "name": "遠端上班",
+      "placeId": "place-hotel",
+      "locked": true,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "清邁時間 08:00–17:00，對應台灣 09:00–18:00。這段鎖定，不能拖。"
+    },
+    {
+      "id": "act-massage-28",
+      "dayId": "day-20261228",
+      "date": "2026-12-28",
+      "start": "17:15",
+      "durationMin": 60,
+      "timezone": "Asia/Bangkok",
+      "category": "other",
+      "name": "選配：Fah Lanna（Loy Kroh）",
+      "placeId": "place-fah-loi",
+      "locked": false,
+      "optional": true,
+      "timeTentative": false,
+      "cost": {
+        "amount": null,
+        "currency": "THB",
+        "scope": "person",
+        "status": "unconfirmed",
+        "note": "按摩價格未查到，不估算"
+      },
+      "transport": null,
+      "film": null,
+      "notes": "步行約 3–5 分鐘。若去，晚餐改約 19:00。務必先預約。12/24、12/26 已經有按摩。"
+    },
+    {
+      "id": "act-go-kiti",
+      "dayId": "day-20261228",
+      "date": "2026-12-28",
+      "start": "17:40",
+      "durationMin": 15,
+      "timezone": "Asia/Bangkok",
+      "category": "transport",
+      "name": "步行到 Kiti Panit",
+      "placeId": null,
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "walk",
+        "fromPlaceId": "place-hotel",
+        "toPlaceId": "place-kiti-panit",
+        "icons": [
+          "walk"
+        ]
+      },
+      "film": null,
+      "notes": "約 700 公尺。若有去按摩，這段改晚一點。"
+    },
+    {
+      "id": "act-kiti",
+      "dayId": "day-20261228",
+      "date": "2026-12-28",
+      "start": "18:00",
+      "durationMin": 100,
+      "timezone": "Asia/Bangkok",
+      "category": "food",
+      "name": "晚餐：Kiti Panit",
+      "placeId": "place-kiti-panit",
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": {
+        "amount": null,
+        "currency": "THB",
+        "scope": "person",
+        "status": "unconfirmed",
+        "note": "餐費未查到，不估算"
+      },
+      "transport": null,
+      "film": null,
+      "notes": "每日晚餐到 21:30。Baan Landai 古城總店週一休，所以排這間。建議訂位。慶祝晚餐若改 Belén，這晚就換掉。"
+    },
+    {
+      "id": "act-go-rabbit",
+      "dayId": "day-20261228",
+      "date": "2026-12-28",
+      "start": "19:40",
+      "durationMin": 20,
+      "timezone": "Asia/Bangkok",
+      "category": "transport",
+      "name": "前往 The White Rabbit",
+      "placeId": null,
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "walk",
+        "fromPlaceId": "place-kiti-panit",
+        "toPlaceId": "place-white-rabbit",
+        "icons": [
+          "walk"
+        ]
+      },
+      "film": null,
+      "notes": "約 1–1.5 公里。也可改 Tha Phae East，那間座標未查到。"
+    },
+    {
+      "id": "act-rabbit",
+      "dayId": "day-20261228",
+      "date": "2026-12-28",
+      "start": "20:00",
+      "durationMin": 70,
+      "timezone": "Asia/Bangkok",
+      "category": "attraction",
+      "name": "The White Rabbit",
+      "placeId": "place-white-rabbit",
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "藏在老宅樓上。"
+    },
+    {
+      "id": "act-bigc-28",
+      "dayId": "day-20261228",
+      "date": "2026-12-28",
+      "start": "21:15",
+      "durationMin": 40,
+      "timezone": "Asia/Bangkok",
+      "category": "attraction",
+      "name": "選配：Big C Pantip",
+      "placeId": "place-big-c-market-pantip",
+      "locked": false,
+      "optional": true,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "飯店旁約 0.2 公里。多個地圖來源寫每日 09:00–24:00，CMHY 寫到 23:00。"
+    },
+    {
+      "id": "act-back-28",
+      "dayId": "day-20261228",
+      "date": "2026-12-28",
+      "start": "21:20",
+      "durationMin": 15,
+      "timezone": "Asia/Bangkok",
+      "category": "transport",
+      "name": "回飯店",
+      "placeId": null,
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "walk",
+        "fromPlaceId": "place-white-rabbit",
+        "toPlaceId": "place-hotel",
+        "icons": [
+          "walk"
+        ]
+      },
+      "film": null,
+      "notes": ""
+    },
+    {
+      "id": "act-work-29",
+      "dayId": "day-20261229",
+      "date": "2026-12-29",
+      "start": "08:00",
+      "durationMin": 540,
+      "timezone": "Asia/Bangkok",
+      "category": "other",
+      "name": "遠端上班",
+      "placeId": "place-hotel",
+      "locked": true,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "清邁時間 08:00–17:00。鎖定。下班後走路去吃飯。"
+    },
+    {
+      "id": "act-go-ekachan",
+      "dayId": "day-20261229",
+      "date": "2026-12-29",
+      "start": "17:40",
+      "durationMin": 15,
+      "timezone": "Asia/Bangkok",
+      "category": "transport",
+      "name": "步行到 Ekachan",
+      "placeId": null,
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "walk",
+        "fromPlaceId": "place-hotel",
+        "toPlaceId": "place-ekachan-the-ethnic-thai-cuisine",
+        "icons": [
+          "walk"
+        ]
+      },
+      "film": null,
+      "notes": "約 400–600 公尺。"
+    },
+    {
+      "id": "act-ekachan",
+      "dayId": "day-20261229",
+      "date": "2026-12-29",
+      "start": "18:00",
+      "durationMin": 110,
+      "timezone": "Asia/Bangkok",
+      "category": "food",
+      "name": "晚餐：Ekachan",
+      "placeId": "place-ekachan-the-ethnic-thai-cuisine",
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": {
+        "amount": null,
+        "currency": "THB",
+        "scope": "person",
+        "status": "unconfirmed",
+        "note": "餐費未查到，不估算"
+      },
+      "transport": null,
+      "film": null,
+      "notes": "米其林 Selected。週二晚餐有開。務必訂位。若改訂 Belén，這晚就換掉，酒吧改選配。"
+    },
+    {
+      "id": "act-belen",
+      "dayId": "day-20261229",
+      "date": "2026-12-29",
+      "start": "18:00",
+      "durationMin": 120,
+      "timezone": "Asia/Bangkok",
+      "category": "food",
+      "name": "選配：Belén 慶祝晚餐",
+      "placeId": "place-belen-by-paulo-airaudo",
+      "locked": false,
+      "optional": true,
+      "timeTentative": false,
+      "cost": {
+        "amount": null,
+        "currency": "THB",
+        "scope": "person",
+        "status": "unconfirmed",
+        "note": "價格未查到，不估算。尚未訂位。"
+      },
+      "transport": null,
+      "film": null,
+      "notes": "一星，InterContinental 2 樓，距飯店約 0.2 公里。每日 17:30–23:00，週三休。可改排 12/28 取代 Kiti Panit，兩晚擇一。須自己提前訂，這頁沒有訂位。"
+    },
+    {
+      "id": "act-go-nopha",
+      "dayId": "day-20261229",
+      "date": "2026-12-29",
+      "start": "20:00",
+      "durationMin": 15,
+      "timezone": "Asia/Bangkok",
+      "category": "transport",
+      "name": "前往 Nophaburi Bar",
+      "placeId": null,
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "grab",
+        "fromPlaceId": "place-ekachan-the-ethnic-thai-cuisine",
+        "toPlaceId": "place-nophaburi",
+        "icons": [
+          "grab"
+        ]
+      },
+      "film": null,
+      "notes": "約 2–2.5 公里。"
+    },
+    {
+      "id": "act-nopha",
+      "dayId": "day-20261229",
+      "date": "2026-12-29",
+      "start": "20:20",
+      "durationMin": 80,
+      "timezone": "Asia/Bangkok",
+      "category": "attraction",
+      "name": "Nophaburi Bar",
+      "placeId": "place-nophaburi",
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "週二有開，週三休。"
+    },
+    {
+      "id": "act-bigc-29",
+      "dayId": "day-20261229",
+      "date": "2026-12-29",
+      "start": "21:45",
+      "durationMin": 30,
+      "timezone": "Asia/Bangkok",
+      "category": "attraction",
+      "name": "選配：Big C Pantip",
+      "placeId": "place-big-c-market-pantip",
+      "locked": false,
+      "optional": true,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "回飯店後可補零食、泡麵、泰奶。"
+    },
+    {
+      "id": "act-work-30",
+      "dayId": "day-20261230",
+      "date": "2026-12-30",
+      "start": "08:00",
+      "durationMin": 240,
+      "timezone": "Asia/Bangkok",
+      "category": "other",
+      "name": "在客房遠端上班",
+      "placeId": "place-hotel",
+      "locked": true,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "清邁時間 08:00–12:00，對應台灣 09:00–13:00。鎖定。中午前先收好要帶上飛機的行李。"
+    },
+    {
+      "id": "act-checkout",
+      "dayId": "day-20261230",
+      "date": "2026-12-30",
+      "start": "12:00",
+      "durationMin": 12,
+      "timezone": "Asia/Bangkok",
+      "category": "lodging",
+      "name": "退房，行李寄放鐘樓櫃台",
+      "placeId": "place-hotel",
+      "locked": true,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "已決定 12:00 退房。只帶筆電與當天用品。"
+    },
+    {
+      "id": "act-go-punspace",
+      "dayId": "day-20261230",
+      "date": "2026-12-30",
+      "start": "12:12",
+      "durationMin": 15,
+      "timezone": "Asia/Bangkok",
+      "category": "transport",
+      "name": "步行到 Punspace",
+      "placeId": null,
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "walk",
+        "fromPlaceId": "place-hotel",
+        "toPlaceId": "place-punspace",
+        "icons": [
+          "walk"
+        ]
+      },
+      "film": null,
+      "notes": "約 1 公里、12–15 分鐘。"
+    },
+    {
+      "id": "act-punspace",
+      "dayId": "day-20261230",
+      "date": "2026-12-30",
+      "start": "12:30",
+      "durationMin": 270,
+      "timezone": "Asia/Bangkok",
+      "category": "other",
+      "name": "Punspace 遠端上班到 17:00",
+      "placeId": "place-punspace",
+      "locked": true,
+      "optional": false,
+      "timeTentative": false,
+      "cost": {
+        "amount": 289,
+        "currency": "THB",
+        "scope": "person",
+        "status": "unconfirmed",
+        "note": "Time Out 2026 年 1 月寫日票約 289 泰銖起。本次讀官網價目沒有得到數字，出發前再確認。"
+      },
+      "transport": null,
+      "film": null,
+      "notes": "行程寫 12:15 開始。步行過去之後，時間軸從 12:30 起，做到 17:00。這段鎖定。客滿可改 The Story 106 或 Heartwork。"
+    },
+    {
+      "id": "act-go-anusarn",
+      "dayId": "day-20261230",
+      "date": "2026-12-30",
+      "start": "17:15",
+      "durationMin": 20,
+      "timezone": "Asia/Bangkok",
+      "category": "transport",
+      "name": "前往阿努薩夜市",
+      "placeId": null,
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "walk",
+        "fromPlaceId": "place-punspace",
+        "toPlaceId": "place-anusarn",
+        "icons": [
+          "walk"
+        ]
+      },
+      "film": null,
+      "notes": ""
+    },
+    {
+      "id": "act-anusarn",
+      "dayId": "day-20261230",
+      "date": "2026-12-30",
+      "start": "17:45",
+      "durationMin": 80,
+      "timezone": "Asia/Bangkok",
+      "category": "food",
+      "name": "晚餐：阿努薩夜市",
+      "placeId": "place-anusarn",
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": {
+        "amount": null,
+        "currency": "THB",
+        "scope": "person",
+        "status": "unconfirmed",
+        "note": "餐費未查到，不估算"
+      },
+      "transport": null,
+      "film": null,
+      "notes": "輕食、伴手禮。不要喝酒。"
+    },
+    {
+      "id": "act-go-bazaar-30",
+      "dayId": "day-20261230",
+      "date": "2026-12-30",
+      "start": "19:05",
+      "durationMin": 10,
+      "timezone": "Asia/Bangkok",
+      "category": "transport",
+      "name": "走到清邁夜市",
+      "placeId": null,
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "walk",
+        "fromPlaceId": "place-anusarn",
+        "toPlaceId": "place-night-bazaar",
+        "icons": [
+          "walk"
+        ]
+      },
+      "film": null,
+      "notes": "昌康路，飯店門口。"
+    },
+    {
+      "id": "act-bazaar-30",
+      "dayId": "day-20261230",
+      "date": "2026-12-30",
+      "start": "19:15",
+      "durationMin": 60,
+      "timezone": "Asia/Bangkok",
+      "category": "attraction",
+      "name": "清邁夜市收尾",
+      "placeId": "place-night-bazaar",
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "補伴手禮。大量零食先在市區買，機場較貴。"
+    },
+    {
+      "id": "act-back-30",
+      "dayId": "day-20261230",
+      "date": "2026-12-30",
+      "start": "20:15",
+      "durationMin": 15,
+      "timezone": "Asia/Bangkok",
+      "category": "transport",
+      "name": "走回飯店",
+      "placeId": null,
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "walk",
+        "fromPlaceId": "place-night-bazaar",
+        "toPlaceId": "place-hotel",
+        "icons": [
+          "walk"
+        ]
+      },
+      "film": null,
+      "notes": "22:00 前要取到行李。"
+    },
+    {
+      "id": "act-pack-30",
+      "dayId": "day-20261230",
+      "date": "2026-12-30",
+      "start": "20:30",
+      "durationMin": 100,
+      "timezone": "Asia/Bangkok",
+      "category": "lodging",
+      "name": "取行李、整裝",
+      "placeId": "place-hotel",
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "預留緩衝，不再排遠的酒吧。"
+    },
+    {
+      "id": "act-go-airport",
+      "dayId": "day-20261230",
+      "date": "2026-12-30",
+      "start": "22:30",
+      "durationMin": 30,
+      "timezone": "Asia/Bangkok",
+      "category": "transport",
+      "name": "前往清邁機場",
+      "placeId": null,
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "grab",
+        "fromPlaceId": "place-hotel",
+        "toPlaceId": "place-cnx",
+        "icons": [
+          "grab"
+        ]
+      },
+      "film": null,
+      "notes": "約 15 分鐘。目標約 23:00 到。可叫 Grab，或問飯店專車。"
+    },
+    {
+      "id": "act-airport-wait",
+      "dayId": "day-20261230",
+      "date": "2026-12-30",
+      "start": "23:00",
+      "durationMin": 160,
+      "timezone": "Asia/Bangkok",
+      "category": "transport",
+      "name": "機場報到與等待",
+      "placeId": "place-cnx",
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "國際線櫃台常見起飛前 3 小時開、前 60 分鐘截止托運。01:40 的班機約 00:40 截止托運。建議先在航空公司的流程裡完成線上報到，出發前再確認。通關後的免稅店與 PANPURI 機場店可能已經關。退稅要在托運前辦查驗。"
+    },
+    {
+      "id": "act-flight-back",
+      "dayId": "day-20261231",
+      "date": "2026-12-31",
+      "start": "01:40",
+      "durationMin": 40,
+      "timezone": "Asia/Bangkok",
+      "category": "transport",
+      "name": "AirAsia 起飛",
+      "placeId": "place-cnx",
+      "locked": true,
+      "optional": false,
+      "timeTentative": false,
+      "cost": {
+        "amount": null,
+        "currency": "THB",
+        "scope": "person",
+        "status": "unconfirmed",
+        "note": "已訂，票價不記入"
+      },
+      "transport": {
+        "mode": "flight",
+        "fromPlaceId": "place-cnx",
+        "toPlaceId": "place-tpe",
+        "icons": [
+          "flight"
+        ]
+      },
+      "film": null,
+      "notes": "已訂。CNX 01:40 → TPE 06:15。票價、票號、座位不記入。這 40 分鐘是起飛時段。"
+    },
+    {
+      "id": "act-arrive-tpe",
+      "dayId": "day-20261231",
+      "date": "2026-12-31",
+      "start": "06:15",
+      "durationMin": 40,
+      "timezone": "Asia/Taipei",
+      "category": "transport",
+      "name": "抵達台北桃園機場",
+      "placeId": "place-tpe",
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "落地後的安排不寫在這頁。"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "exp-grab",
+      "name": "市區 Grab／計程車",
+      "category": "transport",
+      "amount": null,
+      "currency": "THB",
+      "scope": "person",
+      "status": "unconfirmed",
+      "optional": false,
+      "note": "各段車資都沒查到，不估算。"
+    },
+    {
+      "id": "exp-van-in",
+      "name": "飯店機場專車（抵達當晚）",
+      "category": "transport",
+      "amount": 150,
+      "currency": "THB",
+      "scope": "person",
+      "status": "official",
+      "optional": true,
+      "note": "官網寫每人每趟 150 泰銖。也可改 Grab。預設不計入總額。"
+    },
+    {
+      "id": "exp-van-out",
+      "name": "飯店機場專車（12/30 深夜）",
+      "category": "transport",
+      "amount": 150,
+      "currency": "THB",
+      "scope": "person",
+      "status": "official",
+      "optional": true,
+      "note": "官網寫每人每趟 150 泰銖。22:30 能不能叫到，出發前問櫃台。"
+    }
+  ],
+  "packingCategories": [
+    {
+      "id": "scent",
+      "name": "香氛保養",
+      "color": "#F6D27A"
+    },
+    {
+      "id": "pharmacy",
+      "name": "7-11／藥妝",
+      "color": "#A8D3E6"
+    },
+    {
+      "id": "snack",
+      "name": "零食泡麵",
+      "color": "#F2A497"
+    },
+    {
+      "id": "tea",
+      "name": "茶與咖啡",
+      "color": "#B9DAA5"
+    },
+    {
+      "id": "craft",
+      "name": "手作文創",
+      "color": "#DED2ED"
+    },
+    {
+      "id": "local",
+      "name": "在地食品",
+      "color": "#F4C7AA"
+    }
+  ],
+  "packing": [
+    {
+      "id": "pack-01",
+      "categoryId": "scent",
+      "name": "PANPURI 香氛包",
+      "qty": 2,
+      "note": "白布金孔雀。分享文推 Bangkok Night。送禮 1–2 個。價格未核。"
+    },
+    {
+      "id": "pack-02",
+      "categoryId": "scent",
+      "name": "PANPURI 香水油",
+      "qty": 1,
+      "note": "分享文推 CEDRUS ASCENT（無酒精）、Cloudwalker。未核價。"
+    },
+    {
+      "id": "pack-03",
+      "categoryId": "scent",
+      "name": "PANPURI 護手霜",
+      "qty": 1,
+      "note": "分享文：SILENT FLAME／LUMINOUS DAWN／GOLDEN EMBER。香包加護手霜約 ฿1,500–2,500，未核。"
+    },
+    {
+      "id": "pack-04",
+      "categoryId": "scent",
+      "name": "THANN 米糠皂或身體乳",
+      "qty": 1,
+      "note": "分享文，未核到。"
+    },
+    {
+      "id": "pack-05",
+      "categoryId": "scent",
+      "name": "Erb Rich Milk In Oil",
+      "qty": 1,
+      "note": "分享文，未核到。"
+    },
+    {
+      "id": "pack-06",
+      "categoryId": "scent",
+      "name": "Journal 芒果糯米飯香水",
+      "qty": 1,
+      "note": "分享文說 Central Festival 2 樓有店。未核。"
+    },
+    {
+      "id": "pack-07",
+      "categoryId": "pharmacy",
+      "name": "Poy-Sian／Peppermint Field 鼻通",
+      "qty": 2,
+      "note": "分享文約 ฿25。未核。"
+    },
+    {
+      "id": "pack-08",
+      "categoryId": "pharmacy",
+      "name": "娃娃鼻通棒",
+      "qty": 1,
+      "note": "分享文約 ฿50。市集可能排隊。未核。"
+    },
+    {
+      "id": "pack-09",
+      "categoryId": "pharmacy",
+      "name": "青草膏 3 入",
+      "qty": 1,
+      "note": "分享文約 ฿150。未核。"
+    },
+    {
+      "id": "pack-10",
+      "categoryId": "pharmacy",
+      "name": "蛇牌爽身涼感噴霧",
+      "qty": 1,
+      "note": "分享文沒寫價格。"
+    },
+    {
+      "id": "pack-11",
+      "categoryId": "pharmacy",
+      "name": "MAITHONG 沐浴手套",
+      "qty": 1,
+      "note": "分享文 ฿39–105。未核。"
+    },
+    {
+      "id": "pack-12",
+      "categoryId": "snack",
+      "name": "Doi Kham 芒果乾",
+      "qty": 1,
+      "note": "分享文 ฿65 起。未核。"
+    },
+    {
+      "id": "pack-13",
+      "categoryId": "snack",
+      "name": "Bento 辣魷魚片",
+      "qty": 2,
+      "note": "分享文約 ฿25。未核。"
+    },
+    {
+      "id": "pack-14",
+      "categoryId": "snack",
+      "name": "Koh-Kae 椰奶花生",
+      "qty": 2,
+      "note": "分享文約 ฿25。未核。"
+    },
+    {
+      "id": "pack-15",
+      "categoryId": "snack",
+      "name": "Mama 泡麵",
+      "qty": 3,
+      "note": "船麵、綠咖哩雞、鹹蛋黃。含肉調理包能不能帶回，要看成分。"
+    },
+    {
+      "id": "pack-16",
+      "categoryId": "snack",
+      "name": "Hand Brand No.1 迷你香料",
+      "qty": 1,
+      "note": "分享文，未核價。"
+    },
+    {
+      "id": "pack-17",
+      "categoryId": "tea",
+      "name": "Akha Ama 咖啡豆",
+      "qty": 1,
+      "note": "買豆子。未核價。"
+    },
+    {
+      "id": "pack-18",
+      "categoryId": "tea",
+      "name": "Doi Tung 咖啡 200g",
+      "qty": 1,
+      "note": "分享文 Classic Roast 約 ฿250。未核。"
+    },
+    {
+      "id": "pack-19",
+      "categoryId": "tea",
+      "name": "ChaTraMue 紅標泰奶 400g",
+      "qty": 1,
+      "note": "分享文約 ฿90。未核。"
+    },
+    {
+      "id": "pack-20",
+      "categoryId": "tea",
+      "name": "YODCHA 龍眼紅茶 25 入",
+      "qty": 1,
+      "note": "分享文說 Lotus's 較好找。未核。"
+    },
+    {
+      "id": "pack-21",
+      "categoryId": "tea",
+      "name": "Monsoon Tea 鐵盒",
+      "qty": 1,
+      "note": "分享文，未核價。"
+    },
+    {
+      "id": "pack-22",
+      "categoryId": "craft",
+      "name": "Siamaya 手工巧克力",
+      "qty": 1,
+      "note": "未核價。"
+    },
+    {
+      "id": "pack-23",
+      "categoryId": "craft",
+      "name": "青瓷或漆器",
+      "qty": 1,
+      "note": "分享文 ฿300–1,200。易碎，托運。未核。"
+    },
+    {
+      "id": "pack-24",
+      "categoryId": "craft",
+      "name": "Bo Sang 紙傘",
+      "qty": 0,
+      "note": "村子在東邊約 9 公里，這趟不專程去。想買再改數量。分享文 ฿200–1,500。"
+    },
+    {
+      "id": "pack-25",
+      "categoryId": "craft",
+      "name": "瓦萊銀器",
+      "qty": 1,
+      "note": "週六夜市。分享文 ฿800–15,000。未核。"
+    },
+    {
+      "id": "pack-26",
+      "categoryId": "craft",
+      "name": "泰絲或部落織布",
+      "qty": 1,
+      "note": "分享文 ฿250–4,000。未核。"
+    },
+    {
+      "id": "pack-27",
+      "categoryId": "craft",
+      "name": "雕刻皂或木雕",
+      "qty": 1,
+      "note": "分享文皂 ฿100 起。夜市要問價。"
+    },
+    {
+      "id": "pack-28",
+      "categoryId": "local",
+      "name": "Sai Ua 香腸（只現吃）",
+      "qty": 0,
+      "note": "含肉製品不能帶回台灣。數量維持 0。"
+    },
+    {
+      "id": "pack-29",
+      "categoryId": "local",
+      "name": "Nam Prik Noom 青辣椒醬",
+      "qty": 1,
+      "note": "Warorot 有。若含蝦醬或肉，入境規定另看。未核成分。"
+    },
+    {
+      "id": "pack-30",
+      "categoryId": "local",
+      "name": "龍眼乾、果乾",
+      "qty": 1,
+      "note": "Doi Kham 較穩。未核價。"
+    }
+  ],
+  "rates": {
+    "asOf": "2026-12-09",
+    "status": "quoted",
+    "source": "fawazahmed0/currency-api 公開中價，不是銀行牌告。1 泰銖換算新台幣後四捨五入到小數 6 位。",
+    "twdPer": {
+      "THB": 0.973579,
+      "TWD": 1
+    }
+  },
+  "assumptions": [
+    "一人自由行。時區 Asia/Bangkok。台灣慢 1 小時：清邁 08:00 是台灣 09:00。",
+    "去程 AirAsia 12/23 台北 18:55 到清邁 22:00。回程 12/31 清邁 01:40 到台北 06:15。都已訂，票價與票號不寫在這頁。",
+    "住宿是杜昂塔灣酒店，132 Loy Kroh Rd。已訂。12/23 晚入住，12/30 中午 12:00 退房，行李寄放鐘樓櫃台。",
+    "12/28 到 12/30 的 08:00–17:00 遠端上班是鎖定時段。12/30 中午退房後，下午改到 Punspace 做到 17:00，這段也鎖定。",
+    "12/24 到 12/27 是自由活動。清萊、大象、茵他儂用拼團，不單人包車。",
+    "車程沒有即時路況。有預先向公開 OSRM 要過線形的路段會畫在路上，其餘短距離用直線。",
+    "餐費、按摩、Grab 都沒有查到價格，不估算。有寫數字的，狀態會標已查價、官方公開、待確認或估算。",
+    "匯率用 2026-12-09 的公開中價，可以改，畫面上會留下日期。先把同一幣別加總，再換成新台幣，最後才取整。",
+    "米其林清單依行程頁：一星 1、必比登 20、2027 Selected 33。2026 才有、2027 官方頁沒列的分開標。",
+    "地圖底圖是 OpenStreetMap，沒有金鑰，畫面做了灰階。Google 地圖只放外部連結。"
+  ],
+  "openQuestions": [
+    "12/24 要維持帕拉寺，還是改上素貼山雙龍寺。",
+    "12/25 清萊拼團是否還有位，最少 2 人會不會取消。",
+    "12/26 大象自然公園午後場是否訂得到。訂不到就不要改去要共浴的園區。",
+    "12/28 或 12/29 要不要把晚餐改成 Belén。兩晚擇一，12/30 週三公休。",
+    "12/30 下午 Punspace 若滿了，改 The Story 106 或 Heartwork。",
+    "Let’s Relax、Tong Tem Toh、Continental、Calm Suriwong、MaHoRee 還沒有可靠座標。"
+  ],
+  "checklist": [
+    {
+      "id": "chk-chiangrai",
+      "text": "清萊拼團確認 12/25 有位，並填飯店地址",
+      "meta": "最少 2 人成團。選含白廟、黑屋、藍廟的方案。",
+      "done": false
+    },
+    {
+      "id": "chk-enp",
+      "text": "向 Elephant Nature Park 官網訂午後場",
+      "meta": "2,500 泰銖／人，12:00–12:30 接。不要訂會跟真心市集衝突的早場。",
+      "done": false
+    },
+    {
+      "id": "chk-inthanon",
+      "text": "茵他儂團確認 12/27，請放到塔佩門",
+      "meta": "好接週日步行街。",
+      "done": false
+    },
+    {
+      "id": "chk-relax",
+      "text": "Let’s Relax 至少提前 24 小時",
+      "meta": "尼曼 3 巷。座標還沒找到。",
+      "done": false
+    },
+    {
+      "id": "chk-dinner",
+      "text": "Kiti Panit、Ekachan 訂位；Belén 若要去就自己訂",
+      "meta": "Belén 週三休。12/28 與 12/29 擇一。",
+      "done": false
+    },
+    {
+      "id": "chk-massage",
+      "text": "Fah Lanna 或 Calm 若要去就先預約",
+      "meta": "不把電話號碼寫在這頁。",
+      "done": false
+    },
+    {
+      "id": "chk-airport",
+      "text": "12/30 22:00 前回飯店，22:30 出發",
+      "meta": "行李在鐘樓櫃台。托運約 00:40 截止。",
+      "done": false
+    }
+  ],
+  "links": [
+    {
+      "title": "杜昂塔灣酒店",
+      "href": "https://www.duangtawanhotelchiangmai.com/"
+    },
+    {
+      "title": "飯店常見問題",
+      "href": "https://www.duangtawanhotelchiangmai.com/faqs.html"
+    },
+    {
+      "title": "AirAsia 行動報到",
+      "href": "https://www.airasia.com/aa/mobile-check-in/index.html"
+    },
+    {
+      "title": "Elephant Nature Park 預約",
+      "href": "https://elephantnaturepark.org/book-now/"
+    },
+    {
+      "title": "KKday 清萊一日遊",
+      "href": "https://www.kkday.com/zh-tw/product/149661-chiang-rai-day-tour-from-chiang-mai-thailand"
+    },
+    {
+      "title": "KKday 茵他儂一日遊",
+      "href": "https://www.kkday.com/zh-tw/product/125948-doi-inthanon-national-park-highest-point-in-thailand-tour-chiang-mai"
+    },
+    {
+      "title": "Punspace",
+      "href": "https://www.punspace.com/"
+    },
+    {
+      "title": "Fah Lanna 據點",
+      "href": "https://fahlanna.com/location/"
+    }
+  ]
+}

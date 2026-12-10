@@ -1,0 +1,12 @@
+node_modules
+src/data/geocode-raw.json
+__pycache__/
+*.pyc
+dist
+.DS_Store
+.env
+.env.*
+*.local
+.vite
+coverage
+*.log
