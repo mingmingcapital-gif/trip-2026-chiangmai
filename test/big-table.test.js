@@ -1,0 +1,40 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import rows from '../src/data/big-table.json' with { type: 'json' };
+import { TABLE_PLACE_IDS, enrichedRows, filterRows, matchedOnMap } from '../src/lib/big-table.js';
+import { findPrivacyIssues } from '../src/lib/privacy.js';
+import { DARK_TILES } from '../src/lib/basemap.js';
+
+test('大表格是 200 筆獨立資料', () => {
+  assert.equal(rows.length, 200);
+  assert.equal(new Set(rows.map((row) => row.id)).size, 200);
+  assert.equal(rows[0].id, '001');
+  assert.equal(rows.at(-1).id, '200');
+  assert.deepEqual(findPrivacyIssues(rows), []);
+  assert.doesNotMatch(DARK_TILES.url, /apikey|api_key|token=/i);
+  assert.match(DARK_TILES.options.attribution, /Esri/);
+  assert.match(DARK_TILES.options.attribution, /OpenStreetMap/);
+  assert.doesNotMatch(DARK_TILES.url, /cartocdn/);
+});
+
+test('只配對名稱確定、而且已有座標的地點', () => {
+  const enriched = enrichedRows();
+  const byId = Object.fromEntries(enriched.map((row) => [row.id, row]));
+  assert.equal(byId['029'].placeId, 'place-khao-soi-mae-sai');
+  assert.equal(byId['001'].placeId, 'place-wat-phra-singh');
+  assert.deepEqual(byId['001'].dates, ['2026-12-27']);
+  assert.equal(byId['181'].placeId, 'place-north-gate-jazz');
+  assert.equal(byId['055'].placeId, null);
+  assert.equal(byId['074'].placeId, null);
+  assert.equal(byId['161'].placeId, null);
+  assert.equal(byId['165'].placeId, null);
+  assert.equal(byId['199'].placeId, null);
+  for (const row of matchedOnMap(enriched)) {
+    assert.equal(typeof row.lat, 'number');
+    assert.equal(typeof row.lng, 'number');
+    assert.equal(TABLE_PLACE_IDS[row.id], row.placeId);
+  }
+  const shown = filterRows(enriched, { cat: '避雷清單', sort: 'posts' });
+  assert.equal(shown.length, 9);
+  assert.ok(shown[0].posts >= shown.at(-1).posts);
+});

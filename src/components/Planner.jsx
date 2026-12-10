@@ -131,7 +131,10 @@ function EventCard({ activity, top, height, startMin, zone, col, cols, live, hol
 
 export function Planner({ onEdit, onCreate }) {
   const { seed, model, draft, highlightKeys, updateActivity, deleteActivity, setLegOverride, toggleCheck } = useDraft();
-  const [dayId, setDayId] = useState(seed.days[1].id);
+  const [dayId, setDayId] = useState(() => {
+    const match = location.hash.match(/20\d{2}-\d{2}-\d{2}/);
+    return seed.days.find((item) => item.date === match?.[0])?.id || seed.days[1].id;
+  });
   const [cal, setCal] = useState('day');
   const [scope, setScope] = useState('trip');
   const [week, setWeek] = useState(0);
@@ -146,9 +149,20 @@ export function Planner({ onEdit, onCreate }) {
   const previewActivity = model.activities.find((item) => item.id === preview?.id) || null;
 
   function chooseDay(next) {
+    if (!next) return;
     setDayId(next.id);
     setWeek(Math.floor(seed.days.findIndex((item) => item.id === next.id) / 3));
   }
+
+  useEffect(() => {
+    const onHash = () => {
+      const match = location.hash.match(/20\d{2}-\d{2}-\d{2}/);
+      const next = seed.days.find((item) => item.date === match?.[0]);
+      if (next) chooseDay(next);
+    };
+    window.addEventListener('hashchange', onHash);
+    return () => window.removeEventListener('hashchange', onHash);
+  }, [seed.days]);
 
   return (
     <div className="plan" data-testid="plan-page">
