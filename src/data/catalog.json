@@ -1,0 +1,1052 @@
+{
+  "hotel": {
+    "id": "place-hotel",
+    "name": "杜昂塔灣酒店 Duangtawan Hotel",
+    "address": "132 Loy Kroh Rd, Chang Khlan, Chiang Mai 50100",
+    "hours": "官網：14:00 後入住、12:00 退房；可寄放行李",
+    "note": "已訂。夜市區。清單座標標為約略。官網寫機場專車每人每趟 150 泰銖，出發前向櫃台確認。",
+    "lat": 18.78374,
+    "lng": 98.99915
+  },
+  "michelin": [
+    {
+      "id": "cat-belen-by-paulo-airaudo",
+      "name": "Belén by Paulo Airaudo",
+      "level": "star",
+      "area": "夜市區",
+      "address": "2F InterContinental The Mae Ping, 153 Sridonchai Rd",
+      "hours": "17:30–23:00；週三休",
+      "note": "歐陸當代 chef's counter 18 席，需提前訂位；山羊起司 flan 12/28 或 12/29 選配（自行訂位） 座標來源：exa/Google",
+      "lat": 18.782732,
+      "lng": 98.997793
+    },
+    {
+      "id": "cat-guay-jub-chang-moi-tat-mai",
+      "name": "Guay Jub Chang Moi Tat Mai",
+      "level": "bib",
+      "area": "古城東",
+      "address": "99/11-12 Chang Moi Tat Mai Rd",
+      "hours": "每日 10:00–15:00",
+      "note": "粿汁（胡椒湯捲米粿條） 12/26 10:30 選配 座標來源：OSM（店名通用，約略）",
+      "lat": 18.79003,
+      "lng": 98.99866
+    },
+    {
+      "id": "cat-roti-pa-day-rotee-pa-day",
+      "name": "Roti Pa Day（Rotee Pa Day）",
+      "level": "bib",
+      "area": "塔佩門",
+      "address": "Wat Mahawan 前，Tha Phae Rd Soi 4",
+      "hours": "每日 18:30–00:00；只收現金",
+      "note": "椰子油煎 Roti 12/27 21:15 選配 座標來源：exa/Google",
+      "lat": 18.788053,
+      "lng": 98.995894
+    },
+    {
+      "id": "cat-lung-khajohn-wat-ket",
+      "name": "Lung Khajohn Wat Ket",
+      "level": "bib",
+      "area": "河東",
+      "address": "109 Charoen Rajd Rd",
+      "hours": "週一至六 06:00–14:30；週日休",
+      "note": "椰奶蒸米漿餃、木薯餃（使用者貼文） 12/26 10:30 選配 座標來源：OSM",
+      "lat": 18.79241,
+      "lng": 99.00231
+    },
+    {
+      "id": "cat-tue-ka-ko-na-prince",
+      "name": "Tue Ka Ko Na Prince",
+      "level": "bib",
+      "area": "古城東",
+      "address": "Kaeonawarat Rd",
+      "hours": "週一至六 09:00–16:00（週二到 17:00）；週日休",
+      "note": "現炸芋頭；常賣完 座標來源：OSM",
+      "lat": 18.79613,
+      "lng": 99.0064
+    },
+    {
+      "id": "cat-magnolia-cafe",
+      "name": "Magnolia Café",
+      "level": "bib",
+      "area": "古城北",
+      "address": "131/70, 131/82 Rattanakosin Rd",
+      "hours": "週一至六 17:00–22:00；週日休",
+      "note": "炸魷魚花生醬、西瓜配鮭魚鬆（使用者貼文） 座標來源：OSM",
+      "lat": 18.80062,
+      "lng": 98.99714
+    },
+    {
+      "id": "cat-khao-soi-mae-sai",
+      "name": "Khao Soi Mae Sai",
+      "level": "bib",
+      "area": "昌普",
+      "address": "29/1 Ratchaphruek Rd",
+      "hours": "週一至六 08:00–16:00；週日休",
+      "note": "泰北咖哩麵 12/24 午餐（已排） 座標來源：exa/Google",
+      "lat": 18.799599,
+      "lng": 98.975213
+    },
+    {
+      "id": "cat-huen-muan-jai",
+      "name": "Huen Muan Jai",
+      "level": "bib",
+      "area": "昌普",
+      "address": "24 Ratchaphruek Rd",
+      "hours": "週三休；週六 11–15、17–21；其餘 11–21",
+      "note": "泰北家常菜 座標來源：OSM",
+      "lat": 18.79982,
+      "lng": 98.97547
+    },
+    {
+      "id": "cat-chawee",
+      "name": "CHAWEE",
+      "level": "bib",
+      "area": "昌普",
+      "address": "84/20 Chang Phueak",
+      "hours": "週二休；11:00–15:00、17:00–21:00",
+      "note": "每月換菜單（使用者貼文） 座標來源：exa/Google",
+      "lat": 18.825818,
+      "lng": 98.979466
+    },
+    {
+      "id": "cat-jaan-joor",
+      "name": "Jaan Joor",
+      "level": "bib",
+      "area": "昌普",
+      "address": "78/1 Chotana Rd",
+      "hours": "營業時間未核到",
+      "note": "蝦仁炒烤辣椒醬（使用者貼文） 座標來源：找不到可靠座標",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "cat-saiyut-and-doctor-sai-kitchen",
+      "name": "Saiyut and Doctor Sai Kitchen",
+      "level": "bib",
+      "area": "Pa Tan",
+      "address": "32 Chotana Rd Soi 12, Pa Tan",
+      "hours": "週三休；10:00–21:00",
+      "note": "皇家泰式前菜（使用者貼文） 座標來源：exa/Google",
+      "lat": 18.822029,
+      "lng": 98.987255
+    },
+    {
+      "id": "cat-huan-soontaree",
+      "name": "Huan Soontaree",
+      "level": "bib",
+      "area": "Pa Tan",
+      "address": "208 Pa Tan Rd",
+      "hours": "週一至六 16:30–23:00；週日休",
+      "note": "河邊、老闆駐唱（使用者貼文） 座標來源：OSM",
+      "lat": 18.83084,
+      "lng": 98.99433
+    },
+    {
+      "id": "cat-rasik-local-kitchen",
+      "name": "Rasik Local Kitchen",
+      "level": "bib",
+      "area": "夜市區",
+      "address": "44/3 Sridonchai Rd",
+      "hours": "週二休；17:00–21:00；需訂位",
+      "note": "套餐制，14–16 席（使用者貼文） 座標來源：OSM",
+      "lat": 18.78101,
+      "lng": 98.99571
+    },
+    {
+      "id": "cat-euang-kam-sai",
+      "name": "Euang Kam Sai",
+      "level": "bib",
+      "area": "南門 Wua Lai",
+      "address": "185/3 Wua Lai Rd",
+      "hours": "每日 11:00–21:00",
+      "note": "Khao Bai、北泰咖哩牛腩（使用者貼文） 12/26 18:15（週六夜市前） 座標來源：OSM",
+      "lat": 18.77158,
+      "lng": 98.98023
+    },
+    {
+      "id": "cat-sanae-thai-cuisine",
+      "name": "Sanae Thai Cuisine",
+      "level": "bib",
+      "area": "西郊 Suthep",
+      "address": "68 Soi Ban Khang Wat Ram Poeng",
+      "hours": "週一休；週二至日 11:30–21:00",
+      "note": "牛肉料理（使用者貼文） 座標來源：exa/Google",
+      "lat": 18.776862,
+      "lng": 98.946032
+    },
+    {
+      "id": "cat-baan-nam-ngiew-wieng-kao",
+      "name": "Baan Nam Ngiew Wieng Kao",
+      "level": "bib",
+      "area": "西北 Nong Pa Khrang",
+      "address": "99/4 Mu 5, Nong Pa Khrang",
+      "hours": "週一至六 09:30–14:30；週日休（第三方，未經官網確認）",
+      "note": "清萊風 Nam Ngiao，只收現金（使用者貼文） 座標來源：找不到可靠座標",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "cat-lhongkhao-kitchen",
+      "name": "Lhongkhao Kitchen",
+      "level": "bib",
+      "area": "Mae Rim（需包車）",
+      "address": "18 Mu 2, Mae Rim",
+      "hours": "10:30–19:00（週一休為單一第三方來源，未確認）",
+      "note": "北部菜 座標來源：exa/Google",
+      "lat": 18.916976,
+      "lng": 98.951499
+    },
+    {
+      "id": "cat-gongkham",
+      "name": "Gongkham",
+      "level": "bib",
+      "area": "Mae Rim（需包車）",
+      "address": "259/22-23 Mu 1, Rim Tai, Mae Rim",
+      "hours": "每日 09:00–21:00",
+      "note": "北部菜 座標來源：exa/Google",
+      "lat": 18.910001,
+      "lng": 98.951036
+    },
+    {
+      "id": "cat-meena-rice-based-cuisine",
+      "name": "Meena Rice Based Cuisine",
+      "level": "bib",
+      "area": "San Kamphaeng（需包車）",
+      "address": "13/5 Mu 2, San Klang, San Kamphaeng",
+      "hours": "每日 10:00–20:30",
+      "note": "五色米（使用者貼文） 座標來源：OSM（約略）",
+      "lat": 18.7848,
+      "lng": 99.0461
+    },
+    {
+      "id": "cat-huen-jai-yong",
+      "name": "Huen Jai Yong",
+      "level": "bib",
+      "area": "San Kamphaeng（需包車）",
+      "address": "65 Mu 4 Buak Kang, San Kamphaeng",
+      "hours": "週二休；09:00–17:00；現金",
+      "note": "北部菜 座標來源：OSM",
+      "lat": 18.72535,
+      "lng": 99.10271
+    },
+    {
+      "id": "cat-dan-chicken-rice",
+      "name": "Dan Chicken Rice",
+      "level": "bib",
+      "area": "San Sai（需包車）",
+      "address": "45 Mu 3 Old San Sai Rd",
+      "hours": "每日 07:30–14:00",
+      "note": "海南雞飯 座標來源：OSM",
+      "lat": 18.82172,
+      "lng": 99.03325
+    },
+    {
+      "id": "cat-kiti-panit",
+      "name": "Kiti Panit",
+      "level": "selected",
+      "area": "塔佩路",
+      "address": "19 Tha Phae Rd",
+      "hours": "每日 11:30–15:00、17:00–21:30",
+      "note": "蘭納老宅 12/28 晚餐（已排） 座標來源：OSM",
+      "lat": 18.78797,
+      "lng": 99.0005
+    },
+    {
+      "id": "cat-ekachan-the-ethnic-thai-cuisine",
+      "name": "Ekachan The Ethnic Thai Cuisine",
+      "level": "selected",
+      "area": "夜市區",
+      "address": "95 Charoenprathet Rd",
+      "hours": "每日 11:00–15:00、17:00–22:00（週四 12:30–15:00、17:00–21:30）",
+      "note": "民族風泰菜 12/29 晚餐（已排） 座標來源：exa/Google",
+      "lat": 18.7832,
+      "lng": 99.003532
+    },
+    {
+      "id": "cat-redbox",
+      "name": "Redbox",
+      "level": "selected",
+      "area": "Chang Phueak",
+      "address": "6 Soi Jannsaap, Huai Kaeo Rd",
+      "hours": "週二休；午餐 11:30–14:00（Google）",
+      "note": "泰式創意，只有套餐 座標來源：exa/Google",
+      "lat": 18.801677,
+      "lng": 98.969951
+    },
+    {
+      "id": "cat-kinlum-kindee",
+      "name": "Kinlum Kindee",
+      "level": "selected",
+      "area": "San Sai（需包車）",
+      "address": "Ban Hua Fai Soi 5, San Sai",
+      "hours": "週一至四 10:00–19:00；週五至日 10:00–21:00",
+      "note": "北泰菜 座標來源：OSM",
+      "lat": 18.86085,
+      "lng": 99.06589
+    },
+    {
+      "id": "cat-talung-southern-thai-food",
+      "name": "Talung Southern Thai Food",
+      "level": "selected",
+      "area": "Chang Phueak",
+      "address": "8 Chotana Rd Soi 12",
+      "hours": "週一休（Michelin）",
+      "note": "南泰菜 座標來源：chiangmailocator",
+      "lat": 18.8238,
+      "lng": 98.98631
+    },
+    {
+      "id": "cat-sukjai-by-pata-obasan",
+      "name": "Sukjai by Pata Obasan",
+      "level": "selected",
+      "area": "古城東",
+      "address": "40 Charoen Mueang Rd",
+      "hours": "週四休；只收現金",
+      "note": "素食 座標來源：OSM",
+      "lat": 18.78732,
+      "lng": 99.00631
+    },
+    {
+      "id": "cat-tub-ping",
+      "name": "Tub Ping",
+      "level": "selected",
+      "area": "Wiang Kum Kam",
+      "address": "4/9 Mu 3, Pa Daet",
+      "hours": "每日 10:00–23:00",
+      "note": "泰式當代，臨河 座標來源：exa/Google",
+      "lat": 18.755229,
+      "lng": 98.994241
+    },
+    {
+      "id": "cat-laab-ton-yang",
+      "name": "Laab Ton Yang",
+      "level": "selected",
+      "area": "San Phi Suea",
+      "address": "San Phi Suea 分店（地址未核）",
+      "hours": "每日 10:00–21:00",
+      "note": "拉布（lab） 座標來源：OSM 命中為另一分店，不採用",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "cat-busarin-cuisine",
+      "name": "Busarin Cuisine",
+      "level": "selected",
+      "area": "古城北",
+      "address": "133 Rattanakosin Rd",
+      "hours": "週一至六 11:00–17:00；週日休",
+      "note": "北泰菜（Magnolia 新店） 座標來源：exa/Google",
+      "lat": 18.80063,
+      "lng": 98.997261
+    },
+    {
+      "id": "cat-poondang-kaengron",
+      "name": "Poondang Kaengron",
+      "level": "selected",
+      "area": "Saraphi（需包車）",
+      "address": "Saraphi（Mu 2）",
+      "hours": "每日 10:30–22:00",
+      "note": "南泰咖哩 座標來源：OSM（店名拼法近似，約略）",
+      "lat": 18.75244,
+      "lng": 99.05277
+    },
+    {
+      "id": "cat-navan-navan",
+      "name": "NAVAN NAVAN",
+      "level": "selected",
+      "area": "Mae Rim（需包車）",
+      "address": "Mae Rim",
+      "hours": "週一二休；週三至日 17:00–24:00",
+      "note": "座標來源：找不到可靠座標",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "cat-larb-duang-dee-mee-sook",
+      "name": "Larb Duang Dee Mee Sook",
+      "level": "selected",
+      "area": "西南 Suthep",
+      "address": "74 Soi Ban Huai Sai, Mu 4, Suthep",
+      "hours": "每日 11:00–22:00",
+      "note": "拉布 座標來源：chiangmailocator",
+      "lat": 18.75928,
+      "lng": 98.94292
+    },
+    {
+      "id": "cat-chum",
+      "name": "Chum",
+      "level": "selected",
+      "area": "Saraphi（需包車）",
+      "address": "Saraphi",
+      "hours": "每日 10:00–21:00",
+      "note": "蘭納菜 座標來源：OSM（約略）",
+      "lat": 18.72304,
+      "lng": 99.00835
+    },
+    {
+      "id": "cat-nam-ngiao-yong",
+      "name": "Nam Ngiao Yong",
+      "level": "selected",
+      "area": "Siri Wattana 市場",
+      "address": "Siri Wattana Market",
+      "hours": "每日 08:00–17:30",
+      "note": "Nam Ngiao 座標來源：找不到可靠座標",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "cat-yangzi-jiang",
+      "name": "Yangzi Jiang",
+      "level": "selected",
+      "area": "尼曼",
+      "address": "10 Nimmanhaemin Soi 5",
+      "hours": "每日 11:30–14:30、17:30–21:30",
+      "note": "中餐 座標來源：exa/Google",
+      "lat": 18.798473,
+      "lng": 98.968037
+    },
+    {
+      "id": "cat-lumdee-te-khuadang",
+      "name": "Lumdee Te Khuadang",
+      "level": "selected",
+      "area": "San Sai（需包車）",
+      "address": "Wongwaen Rop 2 Rd, San Sai",
+      "hours": "每日 10:30–21:00",
+      "note": "北泰菜 座標來源：OSM",
+      "lat": 18.7985,
+      "lng": 99.03319
+    },
+    {
+      "id": "cat-guay-tiew-pet-tun-saraphi",
+      "name": "Guay Tiew Pet Tun Saraphi",
+      "level": "selected",
+      "area": "Saraphi（需包車）",
+      "address": "Saraphi",
+      "hours": "每日 09:00–16:00",
+      "note": "燉鴨麵 座標來源：找不到可靠座標",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "cat-baan-suan-mae-rim",
+      "name": "Baan Suan Mae Rim",
+      "level": "selected",
+      "area": "Mae Rim（需包車）",
+      "address": "261 Mu 2, Chiang Mai–Fang Rd",
+      "hours": "每日 10:00–22:00",
+      "note": "泰菜 座標來源：OSM（約略）",
+      "lat": 18.94475,
+      "lng": 98.94433
+    },
+    {
+      "id": "cat-rong-cheng",
+      "name": "Rong Cheng",
+      "level": "selected",
+      "area": "Tha Sala",
+      "address": "51 Tha Sala",
+      "hours": "營業時間未核到",
+      "note": "川菜 座標來源：找不到可靠座標",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "cat-tha-kham",
+      "name": "Tha Kham",
+      "level": "selected",
+      "area": "Mae Hia",
+      "address": "Mae Hia",
+      "hours": "營業時間未核到",
+      "note": "座標來源：找不到可靠座標",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "cat-sanpakoi-kanomjeen",
+      "name": "Sanpakoi Kanomjeen",
+      "level": "selected",
+      "area": "河東",
+      "address": "Thasatoi Rd（Thongkam Market）",
+      "hours": "週一至六 11:00–23:00；週日休",
+      "note": "Kanom Jeen；2026 必比登，2027 轉 Selected 座標來源：OSM",
+      "lat": 18.78566,
+      "lng": 99.00863
+    },
+    {
+      "id": "cat-friend-s-table",
+      "name": "Friend's Table",
+      "level": "selected",
+      "area": "Hang Dong（需包車）",
+      "address": "125 Mu 6, Hang Dong",
+      "hours": "週一休；週二至日 18:30–22:30",
+      "note": "品嚐套餐，需訂位 座標來源：exa/Google",
+      "lat": 18.703409,
+      "lng": 98.909185
+    },
+    {
+      "id": "cat-pari",
+      "name": "Pari-",
+      "level": "selected",
+      "area": "尼曼",
+      "address": "17 Sirimangkalajarn Rd Soi 9",
+      "hours": "每日 11:00–15:00、18:00–23:00",
+      "note": "日式居酒屋 × 泰國食材 座標來源：找不到可靠座標",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "cat-moo-ping-khun-por",
+      "name": "Moo Ping Khun Por",
+      "level": "selected",
+      "area": "尼曼",
+      "address": "27 Nimmanhaemin Soi 11",
+      "hours": "週二休；06:30–13:30",
+      "note": "烤豬肉串，早餐 座標來源：exa/Google",
+      "lat": 18.796959,
+      "lng": 98.968976
+    },
+    {
+      "id": "cat-cuisine-de-garden",
+      "name": "Cuisine de Garden",
+      "level": "selected",
+      "area": "Hang Dong（需包車）",
+      "address": "99 Mu 11, Nong Khwai, Hang Dong",
+      "hours": "週一至四 18:00–22:00；週五至日加午餐 12:30–14:30",
+      "note": "套餐，需訂位 座標來源：exa/Google",
+      "lat": 18.717073,
+      "lng": 98.935934
+    },
+    {
+      "id": "cat-withee-laab-charoen-muang",
+      "name": "Withee Laab Charoen Muang",
+      "level": "selected",
+      "area": "河東",
+      "address": "94-120 Charoen Muang Rd, Wat Ket",
+      "hours": "週一休；11:00–22:00",
+      "note": "拉布、北泰菜 座標來源：找不到可靠座標",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "cat-kang-jing-jai",
+      "name": "Kang Jing Jai",
+      "level": "selected",
+      "area": "真心市集",
+      "address": "Jing Jai Market, 46 Atsadathon Rd",
+      "hours": "週一至五 11–21；週六日 09–21",
+      "note": "市集內，泰北融合 座標來源：exa/Google",
+      "lat": 18.805966,
+      "lng": 98.995717
+    },
+    {
+      "id": "cat-khao-four-seasons-chiang-mai",
+      "name": "Khao（Four Seasons Chiang Mai）",
+      "level": "selected",
+      "area": "Mae Rim（需包車）",
+      "address": "502 Mu 1, Mae Rim–Samoeng Old Rd, Rim Tai",
+      "hours": "每日 07:00–22:00（餐期分段）",
+      "note": "飯店內泰餐 座標來源：exa/Google",
+      "lat": 18.912266,
+      "lng": 98.933243
+    },
+    {
+      "id": "cat-maadae-slow-fish",
+      "name": "Maadae Slow Fish",
+      "level": "selected",
+      "area": "塔佩路",
+      "address": "86-88 Thapae Rd",
+      "hours": "週三休（Michelin）；第三方稱暫遷 94-96 Ratchawong Rd，未核",
+      "note": "海鮮 座標來源：地點搬遷，不釘",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "cat-krua-phech-doi-ngam",
+      "name": "Krua Phech Doi Ngam",
+      "level": "selected",
+      "area": "Pa Daet",
+      "address": "267/1 Mu 2, Mahidol Rd, Pa Daet",
+      "hours": "每日 10:30–21:30",
+      "note": "北泰菜 座標來源：exa/Google",
+      "lat": 18.762065,
+      "lng": 98.995306
+    },
+    {
+      "id": "cat-aeeen",
+      "name": "Aeeen",
+      "level": "selected",
+      "area": "西郊 Suthep",
+      "address": "4/13 Mu 5, Khankhlong Chonlaprathan Rd, Suthep",
+      "hours": "週四至日 11:00–17:00；週一至三休",
+      "note": "新式精進料理（素） 座標來源：exa/Google",
+      "lat": 18.770691,
+      "lng": 98.948061
+    },
+    {
+      "id": "cat-phu-khao-fai-udomphon-pork-noodles",
+      "name": "Phu Khao Fai Udomphon Pork Noodles",
+      "level": "selected",
+      "area": "古城",
+      "address": "20 Ratvithi Rd",
+      "hours": "約 10:30–14:30",
+      "note": "豬肉麵，街頭小吃 座標來源：exa/Google",
+      "lat": 18.790639,
+      "lng": 98.991867
+    },
+    {
+      "id": "cat-blackitch-artisan-kitchen",
+      "name": "Blackitch Artisan Kitchen",
+      "level": "selected",
+      "area": "尼曼",
+      "address": "27/1 Nimmanhaemin Soi 7, Suthep",
+      "hours": "週三休；午餐 11:30–14:00；晚餐 17:00–22:00",
+      "note": "套餐，需訂位 座標來源：exa/Google",
+      "lat": 18.798126,
+      "lng": 98.969557
+    },
+    {
+      "id": "cat-baan-landai-fine-thai-cuisine",
+      "name": "Baan Landai Fine Thai Cuisine",
+      "level": "selected-2026",
+      "area": "古城",
+      "address": "252/13 Prapokklao Rd（古城總店）",
+      "hours": "週一休（行程已排）",
+      "note": "2027 官方 Selected 頁未列 12/29 備選 座標來源：總店座標未核到",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "cat-aquila",
+      "name": "Aquila",
+      "level": "selected-2026",
+      "area": "—",
+      "address": "地址未核",
+      "hours": "未核到",
+      "note": "使用者清單列入，2027 官方頁未列 座標來源：找不到",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "cat-aunt-aoy-kitchen",
+      "name": "Aunt Aoy Kitchen",
+      "level": "selected-2026",
+      "area": "—",
+      "address": "地址未核",
+      "hours": "未核到",
+      "note": "使用者清單列入，2027 官方頁未列 座標來源：找不到",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "id": "cat-we-la-dee",
+      "name": "We-La-Dee",
+      "level": "selected-2026",
+      "area": "—",
+      "address": "地址未核",
+      "hours": "未核到",
+      "note": "使用者清單列入，2027 官方頁未列 座標來源：找不到",
+      "lat": null,
+      "lng": null
+    }
+  ],
+  "shopping": [
+    {
+      "id": "cat-one-nimman-panpuri",
+      "name": "One Nimman（PANPURI）",
+      "area": "尼曼",
+      "address": "1 Nimmanhaemin Rd, Suthep",
+      "hours": "PANPURI 週一至五 11:00–21:00、週六日 11:00–22:00（官方）",
+      "note": "文創、選物；PANPURI 在 B 區 1 樓 12/24 晚上順路 座標來源：exa/Google",
+      "lat": 18.7999,
+      "lng": 98.96756
+    },
+    {
+      "id": "cat-central-festival-muji-panpuri",
+      "name": "Central Festival（MUJI；PANPURI 官方清單未列）",
+      "area": "東北 Fah Ham",
+      "address": "99/3 Moo 4, Fah Ham",
+      "hours": "週一至四 11–21；週五 11–22；週六 10–22；週日 10–21",
+      "note": "MUJI 在此；PANPURI 官方門市清單沒有這間 座標來源：chiangmailocator",
+      "lat": 18.807593,
+      "lng": 99.018227
+    },
+    {
+      "id": "cat-big-c-market-pantip",
+      "name": "Big C Market Pantip",
+      "area": "夜市區",
+      "address": "152/1 Changklan Rd",
+      "hours": "每日 09:00–24:00（多個地圖來源；CMHY 寫到 23:00）",
+      "note": "離飯店最近，約 0.2 km 12/28、12/29 晚上選配 座標來源：exa/Google",
+      "lat": 18.781963,
+      "lng": 98.999712
+    },
+    {
+      "id": "cat-big-c-chiang-mai-don-chan",
+      "name": "Big C Chiang Mai Don Chan",
+      "area": "東 Tha Sala",
+      "address": "208 Moo 3, Tha Sala",
+      "hours": "每日 09:00–22:00",
+      "note": "大賣場，多入裝零食、泡麵、泰奶 座標來源：CMHY",
+      "lat": 18.768938,
+      "lng": 99.032908
+    },
+    {
+      "id": "cat-warorot-market",
+      "name": "Warorot Market（瓦洛洛市場）",
+      "area": "古城東",
+      "address": "10, 12, 14 Wichayanon Rd",
+      "hours": "室內每日約 06:00–18:00",
+      "note": "乾貨、香腸、甜點、布 座標來源：Leisure Lanna",
+      "lat": 18.79025,
+      "lng": 99.00052
+    },
+    {
+      "id": "cat-bo-sang",
+      "name": "Bo Sang 紙傘村",
+      "area": "東 San Kamphaeng（約 9 km）",
+      "address": "Bo Sang, Ton Pao, San Kamphaeng",
+      "hours": "營業時間未核到",
+      "note": "手工紙傘；要專程搭車，不排進行程 座標來源：thailandee",
+      "lat": 18.764516,
+      "lng": 99.082296
+    },
+    {
+      "id": "cat-maya",
+      "name": "MAYA Lifestyle Shopping Center",
+      "area": "尼曼",
+      "address": "Huay Kaew Rd（เมญ่า）",
+      "hours": "未核到",
+      "note": "PANPURI 官方門市清單有列 MAYA。座標是 Nominatim 的เมญ่า。",
+      "lat": 18.80243,
+      "lng": 98.9673
+    }
+  ],
+  "alternatives": [
+    {
+      "id": "place-doi-suthep",
+      "name": "素貼山雙龍寺 Wat Phra That Doi Suthep",
+      "address": "9 Moo 9",
+      "hours": "完整時段本次未核到",
+      "note": "12/24 若想改看市景，可取代帕拉寺。 Nominatim：วัดพระธาตุดอยสุเทพราชวรวิหาร",
+      "lat": 18.8050094,
+      "lng": 98.9221843,
+      "group": "寺廟"
+    },
+    {
+      "id": "place-wat-chiang-man",
+      "name": "瓦清曼寺 Wat Chiang Man",
+      "address": "171 Ratchapakhinai Rd",
+      "hours": "旅遊局資料曾寫 06:00–17:00",
+      "note": "清邁最古寺。12/27 晚上殿區可能已關。 Nominatim：วัดเชียงมั่น",
+      "lat": 18.7935584,
+      "lng": 98.9893792,
+      "group": "寺廟"
+    },
+    {
+      "id": "place-khao-soi-khun-yai",
+      "name": "Khao Soi Khun Yai",
+      "address": "Sri Poom 8 Alley",
+      "hours": "分享文 10:00–14:00，賣完收（未核到）",
+      "note": "不順 12/24 西邊路線。 Nominatim：Khao Soi Khun Yai",
+      "lat": 18.7953327,
+      "lng": 98.9832948,
+      "group": "小吃"
+    },
+    {
+      "id": "place-neng",
+      "name": "Neng Roasted Pork",
+      "address": "2 Rattanakosin Rd",
+      "hours": "分享文 10:30–22:00（未核到）",
+      "note": "甕仔烤豬。 Nominatim：Neng Roast Pork Leg",
+      "lat": 18.7997743,
+      "lng": 99.0047775,
+      "group": "小吃"
+    },
+    {
+      "id": "place-akha-original",
+      "name": "Akha Ama（The New Original）",
+      "address": "Moonmueang Soi 9",
+      "hours": "分享文 08:00–17:00（未核到）",
+      "note": "17:00 打烊，上班日趕不上。 Nominatim：Akha Ama (The New Original)",
+      "lat": 18.7940271,
+      "lng": 98.9925601,
+      "group": "咖啡"
+    },
+    {
+      "id": "place-roast8ry",
+      "name": "Roast8ry Lab",
+      "address": "14 Nimman Lane 3",
+      "hours": "分享文 08:00–17:00（未核到）",
+      "note": "與 12/24 按摩時段對不上。 Nominatim：Roast8ry Lab",
+      "lat": 18.798829,
+      "lng": 98.9686322,
+      "group": "咖啡"
+    },
+    {
+      "id": "place-ristr8to",
+      "name": "Ristr8to Original",
+      "address": "15/3 Nimman Rd",
+      "hours": "分享文 07:00–17:30（未核到）",
+      "note": "在尼曼。 Overpass：name=Ristr8to，amenity=cafe",
+      "lat": 18.7991,
+      "lng": 98.96722,
+      "group": "咖啡"
+    },
+    {
+      "id": "place-graph",
+      "name": "Graph Cafe 古城本店",
+      "address": "25/1 Ratvithi Rd",
+      "hours": "本店時間未核到",
+      "note": "12/24 已改去班康瓦分店。 Nominatim：Graph",
+      "lat": 18.7915849,
+      "lng": 98.9915628,
+      "group": "咖啡"
+    },
+    {
+      "id": "place-zoe",
+      "name": "Zoe in Yellow",
+      "address": "48/1 Ratvithi Rd",
+      "hours": "分享文 17:00–24:00（未核到）",
+      "note": "風格較嗨，不替換 12/28 的調酒吧。 Nominatim：Zoe in Yellow Pub",
+      "lat": 18.7908639,
+      "lng": 98.9905989,
+      "group": "酒吧"
+    },
+    {
+      "id": "place-ejs",
+      "name": "Elephant Jungle Sanctuary",
+      "address": "356 M.9 San Pa Tong",
+      "hours": "分享文 09:00–17:00（未核到）",
+      "note": "不建議替換 ENP。先問洗澡與團次。 Nominatim：Elephant Jungle Sanctuary",
+      "lat": 18.6738311,
+      "lng": 98.8696531,
+      "group": "大象"
+    },
+    {
+      "id": "place-jungle-flight",
+      "name": "Jungle Flight",
+      "address": "Doi Saket",
+      "hours": "分享文 09:00–14:30（未核到）",
+      "note": "滑索，要占半天，不插入。 Nominatim：Jungle Flight (zip line)",
+      "lat": 18.9529042,
+      "lng": 99.2962861,
+      "group": "戶外"
+    },
+    {
+      "id": "place-fah-spa",
+      "name": "Fah Lanna Spa 古成分店",
+      "address": "57, 57/1 Wiang Kaew Rd",
+      "hours": "分享文 12:00–21:00（未核到）",
+      "note": "12/28 選配改用更近的 Loy Kroh 分店。 Nominatim：Fah Lanna Spa",
+      "lat": 18.7929728,
+      "lng": 98.9860419,
+      "group": "按摩"
+    },
+    {
+      "id": "place-fah-loi",
+      "name": "Fah Lanna Massage Loy Kroh",
+      "address": "163 Loi Kroh Rd",
+      "hours": "官網每日 12:00–21:00",
+      "note": "飯店附近。60 分鐘最晚約 20:00。 Photon／OSM：Fah Lanna，ถนนลอยเคราะห์",
+      "lat": 18.7839781,
+      "lng": 99.002634,
+      "group": "按摩"
+    },
+    {
+      "id": "place-pai",
+      "name": "拜縣 Pai",
+      "address": "Mae Hong Son",
+      "hours": "",
+      "note": "山路多彎，建議兩天一夜，這趟不排。 Nominatim：ปาย",
+      "lat": 19.3581061,
+      "lng": 98.4405794,
+      "group": "一日遊"
+    },
+    {
+      "id": "place-story106",
+      "name": "The Story 106",
+      "address": "Tha Phae Rd 200–202",
+      "hours": "地圖列表約 08:00–21:00，官網未列",
+      "note": "12/30 下午備選。 Nominatim：The Story",
+      "lat": 18.7876342,
+      "lng": 98.9982798,
+      "group": "工作"
+    },
+    {
+      "id": "place-heartwork",
+      "name": "Heartwork the Sharing Space",
+      "address": "Kampangdin Rd 196",
+      "hours": "週一至週六 09:00–17:30；週日休（Time Out）",
+      "note": "12/30 下午備選。 Nominatim：Heartwork the Sharing Space",
+      "lat": 18.7776871,
+      "lng": 98.995543,
+      "group": "工作"
+    }
+  ],
+  "unresolved": [
+    {
+      "name": "Jaan Joor",
+      "address": "78/1 Chotana Rd",
+      "reason": "找不到可靠座標"
+    },
+    {
+      "name": "Baan Nam Ngiew Wieng Kao",
+      "address": "99/4 Mu 5, Nong Pa Khrang",
+      "reason": "找不到可靠座標"
+    },
+    {
+      "name": "Laab Ton Yang",
+      "address": "San Phi Suea 分店（地址未核）",
+      "reason": "OSM 命中為另一分店，不採用"
+    },
+    {
+      "name": "NAVAN NAVAN",
+      "address": "Mae Rim",
+      "reason": "找不到可靠座標"
+    },
+    {
+      "name": "Nam Ngiao Yong",
+      "address": "Siri Wattana Market",
+      "reason": "找不到可靠座標"
+    },
+    {
+      "name": "Guay Tiew Pet Tun Saraphi",
+      "address": "Saraphi",
+      "reason": "找不到可靠座標"
+    },
+    {
+      "name": "Rong Cheng",
+      "address": "51 Tha Sala",
+      "reason": "找不到可靠座標"
+    },
+    {
+      "name": "Tha Kham",
+      "address": "Mae Hia",
+      "reason": "找不到可靠座標"
+    },
+    {
+      "name": "Pari-",
+      "address": "17 Sirimangkalajarn Rd Soi 9",
+      "reason": "找不到可靠座標"
+    },
+    {
+      "name": "Withee Laab Charoen Muang",
+      "address": "94-120 Charoen Muang Rd, Wat Ket",
+      "reason": "找不到可靠座標"
+    },
+    {
+      "name": "Maadae Slow Fish",
+      "address": "86-88 Thapae Rd",
+      "reason": "地點搬遷，不釘"
+    },
+    {
+      "name": "Baan Landai Fine Thai Cuisine",
+      "address": "252/13 Prapokklao Rd（古城總店）",
+      "reason": "總店座標未核到"
+    },
+    {
+      "name": "Aquila",
+      "address": "地址未核",
+      "reason": "找不到"
+    },
+    {
+      "name": "Aunt Aoy Kitchen",
+      "address": "地址未核",
+      "reason": "找不到"
+    },
+    {
+      "name": "We-La-Dee",
+      "address": "地址未核",
+      "reason": "找不到"
+    },
+    {
+      "name": "Let’s Relax Spa Nimman Soi 3",
+      "address": "尼曼 3 巷",
+      "reason": "Nominatim／Photon 沒有對上尼曼 3 巷這間。Photon 命中的是 Loy Kroh 另一點，不採用。"
+    },
+    {
+      "name": "Tong Tem Toh",
+      "address": "尼曼",
+      "reason": "Nominatim 無結果。Photon 只有一條沒有店名的尼曼 13 巷座標，不採用。"
+    },
+    {
+      "name": "The Continental Bar",
+      "address": "尼曼巷內",
+      "reason": "沒有店名相符的命中。"
+    },
+    {
+      "name": "Calm Massage & Spa（Suriwong）",
+      "address": "Suriwong",
+      "reason": "Overpass 有其他 Calm 點，都不在 Suriwong、也不在飯店南邊 500–700 公尺，不採用。"
+    },
+    {
+      "name": "MaHoRee City of Music",
+      "address": "Prapokklao",
+      "reason": "查到的是城市名稱，不是這間店。"
+    },
+    {
+      "name": "Tha Phae East",
+      "address": "塔佩路巷內",
+      "reason": "英文查詢命中外府地點，不採用。"
+    },
+    {
+      "name": "Khao Soi Mae Manee",
+      "address": "24 Chotana Rd",
+      "reason": "命中的是泛稱 Kao Soi，不是 Mae Manee。"
+    },
+    {
+      "name": "Cheevit Cheeva",
+      "address": "6 Siri Mangkalajarn Rd Lane 7",
+      "reason": "命中點在東邊 99.02，與西邊地址不符，不採用。"
+    },
+    {
+      "name": "CHARLIE THAI TEA",
+      "address": "尼曼 9 巷與 13 巷",
+      "reason": "沒有店名相符的命中。"
+    },
+    {
+      "name": "Warm Up Cafe",
+      "address": "40 Nimman Rd",
+      "reason": "Nominatim 無結果。"
+    },
+    {
+      "name": "Akha Ama La Fattoria",
+      "address": "175 Rachadamnoen Rd",
+      "reason": "Overpass 有 Akha Ama Phrasingh 這筆，但這次查詢沒有帶回座標，不猜。"
+    },
+    {
+      "name": "CMU Night Market",
+      "address": "Soi Suthep",
+      "reason": "Nominatim 無結果。"
+    },
+    {
+      "name": "San Kamphaeng Hot Springs",
+      "address": "Mae On",
+      "reason": "Nominatim 無結果。"
+    },
+    {
+      "name": "Chiang Mai Elephant Sanctuary",
+      "address": "136/8 Ratchapakhinai Rd",
+      "reason": "命中的 Elephant Sanctuary 在市北，不是這條古城地址，不採用。"
+    },
+    {
+      "name": "Grandma's Home Cooking School",
+      "address": "172/7 Saraphi",
+      "reason": "命中點在羅勇府，不採用。"
+    },
+    {
+      "name": "Phoenix Adventure Park",
+      "address": "147 Moo 6 Mae Raem",
+      "reason": "命中的是另一個 adventure park 名稱，不採用。"
+    },
+    {
+      "name": "Ang Ka 雲霧森林木棧道",
+      "address": "Doi Inthanon 山頂",
+      "reason": "沒有名為 Ang Ka trail 的命中。行程改標在雙塔，不另釘。"
+    },
+    {
+      "name": "Elephant Nature Park 市區辦公室",
+      "address": "1 Ratchamanka Rd",
+      "reason": "只查到 Mae Taeng 園區，市區辦公室沒有命中。"
+    }
+  ]
+}
