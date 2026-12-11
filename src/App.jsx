@@ -8,6 +8,7 @@ import { Places } from './components/Places.jsx';
 import { BigTable } from './components/BigTable.jsx';
 import { ActivityDialog } from './components/ActivityDialog.jsx';
 import { collectLines, summarize, formatTwd } from './lib/money.js';
+import { ThemeProvider, useTheme } from './theme.jsx';
 import { buildIcs } from './lib/ics.js';
 import { assertImportSafe } from './lib/privacy.js';
 
@@ -40,6 +41,7 @@ function download(name, text, type) {
 
 function Shell() {
   const api = useDraft();
+  const { dark } = useTheme();
   const { seed, draft, model, stale, toast, reset, dismissStale, undo, addActivity, updateActivity, importDraft, exportBody, setCostVisible, notify } = api;
   const [page, setPage] = useState(pageFromHash);
   const [open, setOpen] = useState(false);
@@ -83,7 +85,7 @@ function Shell() {
   }
 
   return (
-    <div className="phone">
+    <div className={dark ? 'phone is-site-dark' : 'phone'}>
       <div className="phone-scroll">
       <header className="site-head">
         <BrandMark />
@@ -161,7 +163,9 @@ function Shell() {
 export function App() {
   return (
     <DraftProvider>
-      <Shell />
+      <ThemeProvider>
+        <Shell />
+      </ThemeProvider>
     </DraftProvider>
   );
 }

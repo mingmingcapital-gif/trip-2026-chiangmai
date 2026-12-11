@@ -6,10 +6,11 @@ import { findPrivacyIssues } from '../src/lib/privacy.js';
 import { DARK_TILES } from '../src/lib/basemap.js';
 
 test('大表格是 200 筆獨立資料', () => {
-  assert.equal(rows.length, 200);
-  assert.equal(new Set(rows.map((row) => row.id)).size, 200);
+  assert.equal(rows.length, 201);
+  assert.equal(new Set(rows.map((row) => row.id)).size, 201);
   assert.equal(rows[0].id, '001');
-  assert.equal(rows.at(-1).id, '200');
+  assert.equal(rows.at(-1).id, '201');
+  assert.equal(rows.at(-1).name, 'Yoh（โยว）');
   assert.deepEqual(findPrivacyIssues(rows), []);
   assert.doesNotMatch(DARK_TILES.url, /apikey|api_key|token=/i);
   assert.match(DARK_TILES.options.attribution, /Esri/);
@@ -24,6 +25,8 @@ test('只配對名稱確定、而且已有座標的地點', () => {
   assert.equal(byId['001'].placeId, 'place-wat-phra-singh');
   assert.deepEqual(byId['001'].dates, ['2026-12-27']);
   assert.equal(byId['181'].placeId, 'place-north-gate-jazz');
+  assert.equal(byId['201'].placeId, 'place-yoh');
+  assert.deepEqual(byId['201'].dates, ['2026-12-24']);
   assert.equal(byId['055'].placeId, null);
   assert.equal(byId['074'].placeId, null);
   assert.equal(byId['161'].placeId, null);

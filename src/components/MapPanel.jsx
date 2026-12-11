@@ -5,7 +5,8 @@ import catalog from '../data/catalog.json';
 import { lineForSegment, mapsUrl, placeMapsUrl } from '../lib/geo.js';
 import { MODE_COLOR, MODE_LABEL, CATEGORY_COLOR, MICHELIN_LABEL, dayColor, dayInk } from '../lib/labels.js';
 import { rowsForPlace } from '../lib/big-table.js';
-import { tilesFor, useBasemap } from '../lib/basemap.js';
+import { tilesFor } from '../lib/basemap.js';
+import { useTheme } from '../theme.jsx';
 import { formatDuration, monthDayLabel } from '../lib/time.js';
 import { formatAmount } from '../lib/money.js';
 
@@ -123,7 +124,7 @@ export function MapPanel({ activities, segments, days = [], day, scope, onScope,
   const [focusDate, setFocusDate] = useState(null);
   const [layers, setLayers] = useState({ michelin: false, alt: false, shop: false });
   const [rings, setRings] = useState({ 1: true, 3: true, 5: true });
-  const { dark, toggle: toggleDark } = useBasemap();
+  const { dark, toggle: toggleDark } = useTheme();
   const tileRef = useRef(null);
   const visible = segments.filter((segment) => {
     if (scope === 'day') return segment.date === day.date;

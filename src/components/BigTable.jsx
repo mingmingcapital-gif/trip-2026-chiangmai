@@ -67,7 +67,7 @@ export function BigTable() {
                     <span className="risk-pill" style={{ background: RISK_COLOR[row.risk] }}>{row.risk}</span>
                     <strong>{row.name}</strong>
                     <small>{row.cat} · {row.area} · {row.price}</small>
-                    <small>貼文 {row.posts} · 愛心 {row.likes} · 留言 {row.comments}</small>
+                    <small>貼文 {row.posts ?? '—'} · 愛心 {row.likes} · 留言 {row.comments ?? '—'}</small>
                   </button>
                   {row.dates.length ? (
                     <p className="in-trip">已在行程

@@ -35,6 +35,7 @@ export const TABLE_PLACE_IDS = {
   '163': 'place-inthanon',
   '180': 'place-zoe',
   '181': 'place-north-gate-jazz',
+  '201': 'place-yoh',
 };
 
 export const CATS = ['寺廟景點', '美食小吃', '咖啡廳泰奶', '按摩SPA', '必買購物', '夜市市集', '一日遊', '酒吧夜生活', '避雷清單'];
@@ -116,8 +117,9 @@ export function filterRows(list, { query = '', cat = 'all', risk = 'all', sort =
     return `${row.id} ${row.name} ${row.area} ${row.note} ${row.cat}`.toLowerCase().includes(needle);
   });
   next = [...next];
-  if (sort === 'posts') next.sort((a, b) => b.posts - a.posts || a.id.localeCompare(b.id));
-  else if (sort === 'comments') next.sort((a, b) => b.comments - a.comments || a.id.localeCompare(b.id));
+  const heat = (value) => (typeof value === 'number' ? value : -1);
+  if (sort === 'posts') next.sort((a, b) => heat(b.posts) - heat(a.posts) || a.id.localeCompare(b.id));
+  else if (sort === 'comments') next.sort((a, b) => heat(b.comments) - heat(a.comments) || a.id.localeCompare(b.id));
   else next.sort((a, b) => a.id.localeCompare(b.id));
   return next;
 }
