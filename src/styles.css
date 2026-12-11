@@ -202,6 +202,26 @@ p { margin: .2rem 0; }
 .tiny, .rate-row input, .packing-tools input, .qty, .note, .dialog input, .dialog select, .dialog textarea { border: 2px solid var(--ink); border-radius: 10px; background: #fff; padding: 4px 6px; }
 .progress { height: 12px; border: 2px solid var(--ink); border-radius: 99px; overflow: hidden; }
 .progress span { display: block; height: 100%; background: var(--transport); }
+.pack-photo { grid-column: 1 / -1; margin: 0; }
+.pack-photo img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; background: #ece7df; }
+.pack-photo figcaption { font-size: 12px; padding: 4px 0 0; }
+.pack-photo a { color: var(--gold); }
+.phone.is-site-dark { --paper: #1c1917; --card: #2a2624; --ink: #f6f1e8; background: #1c1917; color: #f6f1e8; }
+.phone.is-site-dark .page-card,
+.phone.is-site-dark .pack-group,
+.phone.is-site-dark .tabbar,
+.phone.is-site-dark .map-card,
+.phone.is-site-dark .cal-card,
+.phone.is-site-dark .big-list li,
+.phone.is-site-dark .dialog { background: #2a2624; color: #f6f1e8; }
+.phone.is-site-dark .tabbar { border-top-color: #f6f1e8; }
+.phone.is-site-dark .tabbar a { color: #f6f1e8; }
+.phone.is-site-dark input,
+.phone.is-site-dark select,
+.phone.is-site-dark textarea { background: #1c1917; color: #f6f1e8; }
+.phone.is-site-dark .pack-photo img { background: #1c1917; }
+.phone.is-site-dark .muted,
+.phone.is-site-dark small { color: #d9d0c4; }
 .pack-group { margin-top: 12px; overflow: hidden; }
 .pack-group h3 { margin: 0; padding: 8px 12px; border-bottom: 3px solid var(--ink); }
 .pack-group li { display: grid; grid-template-columns: 1fr 72px; gap: 6px; padding: 8px 12px; border-top: 1px solid #eadfce; }

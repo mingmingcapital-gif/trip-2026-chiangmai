@@ -1,0 +1,68 @@
+{
+  "pack-12": {
+    "src": "https://images.openfoodfacts.org/images/products/885/077/310/4601/front_en.9.400.jpg",
+    "alt": "ดอยคำ Doi Kham 芒果乾包裝",
+    "credit": "Open Food Facts（CC BY-SA）",
+    "href": "https://world.openfoodfacts.org/product/8850773104601"
+  },
+  "pack-13": {
+    "src": "https://images.openfoodfacts.org/images/products/885/015/740/0022/front_th.15.400.jpg",
+    "alt": "Bento 香蒜辣味魷魚片包裝",
+    "credit": "Open Food Facts（CC BY-SA）",
+    "href": "https://world.openfoodfacts.org/product/8850157400022"
+  },
+  "pack-14": {
+    "src": "https://images.openfoodfacts.org/images/products/885/202/366/4248/front_en.70.400.jpg",
+    "alt": "Koh-Kae 椰奶花生罐",
+    "credit": "Open Food Facts（CC BY-SA）",
+    "href": "https://world.openfoodfacts.org/product/8852023664248"
+  },
+  "pack-15": {
+    "src": "https://images.openfoodfacts.org/images/products/885/098/714/4912/front_fr.13.400.jpg",
+    "alt": "MAMA 綠咖哩味即食麵",
+    "credit": "Open Food Facts（CC BY-SA）",
+    "href": "https://world.openfoodfacts.org/product/8850987144912"
+  },
+  "pack-22": {
+    "src": "https://images.openfoodfacts.org/images/products/885/712/616/3216/front_en.8.400.jpg",
+    "alt": "Siamaya 榴槤牛奶巧克力",
+    "credit": "Open Food Facts（CC BY-SA）",
+    "href": "https://world.openfoodfacts.org/product/8857126163216"
+  },
+  "pack-23": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Thai_Celadon_Tea_Set_20250226.jpg?width=640",
+    "alt": "泰國青瓷茶具，不是漆器",
+    "credit": "Wikimedia Commons（CC BY-SA 4.0）",
+    "href": "https://commons.wikimedia.org/wiki/File:Thai_Celadon_Tea_Set_20250226.jpg"
+  },
+  "pack-24": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Schirme_gr%C3%BCn_gelb_Bo_Sang_Ching_Mai_Thailand.jpg?width=640",
+    "alt": "清邁波桑手繪紙傘",
+    "credit": "Wikimedia Commons（CC BY-SA 3.0）",
+    "href": "https://commons.wikimedia.org/wiki/File:Schirme_gr%C3%BCn_gelb_Bo_Sang_Ching_Mai_Thailand.jpg"
+  },
+  "pack-26": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Thai_Silk_Cloth_-_Ban_Tha_Sawang.jpg?width=640",
+    "alt": "泰國絲綢布料",
+    "credit": "Wikimedia Commons（CC BY-SA 3.0）",
+    "href": "https://commons.wikimedia.org/wiki/File:Thai_Silk_Cloth_-_Ban_Tha_Sawang.jpg"
+  },
+  "pack-28": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Sai_ua.JPG?width=640",
+    "alt": "切開的泰北香腸 Sai Ua",
+    "credit": "Wikimedia Commons（CC BY-SA 3.0）",
+    "href": "https://commons.wikimedia.org/wiki/File:Sai_ua.JPG"
+  },
+  "pack-29": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Nam_phrik_num.jpg?width=640",
+    "alt": "一碗青辣椒醬 Nam Prik Noom",
+    "credit": "Wikimedia Commons（CC BY-SA 3.0）",
+    "href": "https://commons.wikimedia.org/wiki/File:Nam_phrik_num.jpg"
+  },
+  "pack-30": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dried_longan_(20240619).jpg?width=640",
+    "alt": "帶殼龍眼乾",
+    "credit": "Wikimedia Commons（CC0）",
+    "href": "https://commons.wikimedia.org/wiki/File:Dried_longan_(20240619).jpg"
+  }
+}

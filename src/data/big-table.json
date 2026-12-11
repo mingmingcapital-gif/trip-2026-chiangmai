@@ -2398,5 +2398,101 @@
     "likes": "1.5K",
     "comments": 79,
     "note": "未標價攤位先問價，避免結帳驚喜"
+  },
+  {
+    "id": "201",
+    "cat": "酒吧夜生活",
+    "name": "Yoh（โยว）",
+    "area": "尼曼",
+    "price": "฿200–400",
+    "risk": "可信",
+    "posts": null,
+    "likes": "—",
+    "comments": null,
+    "note": "2026-12-11 依 Google 地圖核對：黑膠與 DJ 酒吧，109 Prapokklao Road Nimmanhaemin，每日 18:00–00:00，評分 4.3（193 則）。這列不是 AI 熱度彙整，貼文數與留言留空。介紹：https://brutus.jp/en/post-444594/"
+  },
+  {
+    "id": "202",
+    "cat": "咖啡廳泰奶",
+    "name": "CHARLIE THAI TEA × KAME KAFE",
+    "area": "尼曼 9 巷",
+    "price": "—",
+    "risk": "可信",
+    "posts": null,
+    "likes": "—",
+    "comments": null,
+    "note": "2026-12-11 Google 地圖核對：4.9（1,567 則），營業到 22:00，座位很少。座標 18.7976189, 98.9683759。這列不是 AI 熱度彙整。"
+  },
+  {
+    "id": "203",
+    "cat": "按摩SPA",
+    "name": "Amora 按摩",
+    "area": "塔佩路",
+    "price": "—",
+    "risk": "可信",
+    "posts": null,
+    "likes": "—",
+    "comments": null,
+    "note": "201 Tha Phae Rd。2026-12-11 Google 地圖：4.9（128 則），每日 10:00–00:00。按摩備選。這列不是 AI 熱度彙整。"
+  },
+  {
+    "id": "204",
+    "cat": "美食小吃",
+    "name": "合艾炸雞二店",
+    "area": "Bumrung Buri",
+    "price": "—",
+    "risk": "可信",
+    "posts": null,
+    "likes": "—",
+    "comments": null,
+    "note": "Hat Yai Fried Chicken 二店，17/1 Bumrung Buri Rd，06:00–21:00。用餐備選。這列不是 AI 熱度彙整。"
+  },
+  {
+    "id": "205",
+    "cat": "一日遊",
+    "name": "Dantewada（แดนเทวดา）",
+    "area": "湄登",
+    "price": "80฿",
+    "risk": "可信",
+    "posts": null,
+    "likes": "—",
+    "comments": null,
+    "note": "288 San Mahaphon, Mae Taeng。2026-12-11 Google 地圖：4.5（6,114 則），08:00–18:00，約 80 泰銖。備選，沒有排進某一天。這列不是 AI 熱度彙整。"
+  },
+  {
+    "id": "206",
+    "cat": "美食小吃",
+    "name": "昌普烤豬肉串（หมูปิ้งช้างเผือก）",
+    "area": "昌普路",
+    "price": "—",
+    "risk": "可信",
+    "posts": null,
+    "likes": "—",
+    "comments": null,
+    "note": "49/9 Chang Phueak Rd，Pan Cosmetic 旁邊。2026-12-11 Google 地圖：4.6（25 則）。Google 列出 06:00–08:00，常常早賣完。12/28–12/30 早餐選配。這列不是 AI 熱度彙整。"
+  },
+  {
+    "id": "207",
+    "cat": "美食小吃",
+    "name": "打拋牛肉 Kaphrao Nuea Nuea（กะเพราเนื้อเนื้อ）",
+    "area": "Suthep 路",
+    "price": "—",
+    "risk": "可信",
+    "posts": null,
+    "likes": "—",
+    "comments": null,
+    "note": "Lang Mor 夜市。2026-12-11 Google 地圖：4.3（292 則），17:00–22:00。12/24 晚上選配。這列不是 AI 熱度彙整。"
+  },
+  {
+    "id": "208",
+    "cat": "美食小吃",
+    "name": "腸粉 Chang Fen",
+    "area": "地點未確認",
+    "price": "—",
+    "risk": "留意",
+    "posts": null,
+    "likes": "—",
+    "comments": null,
+    "note": "腸粉。地點尚未確認，不上地圖，也不猜座標。這列不是 AI 熱度彙整。"
   }
 ]

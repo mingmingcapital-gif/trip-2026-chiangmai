@@ -1,5 +1,3 @@
-import { useEffect, useState } from 'react';
-
 const KEY = 'trip-2026-chiangmai-basemap';
 
 export function readBasemapChoice() {
@@ -48,22 +46,4 @@ export const DARK_TILES = {
 
 export function tilesFor(dark) {
   return dark ? DARK_TILES : LIGHT_TILES;
-}
-
-export function useBasemap() {
-  const [choice, setChoice] = useState(readBasemapChoice);
-  const [systemDark, setSystemDark] = useState(systemPrefersDark);
-  useEffect(() => {
-    const media = window.matchMedia('(prefers-color-scheme: dark)');
-    const onChange = () => setSystemDark(media.matches);
-    media.addEventListener('change', onChange);
-    return () => media.removeEventListener('change', onChange);
-  }, []);
-  const dark = choice === 'system' ? systemDark : choice === 'dark';
-  function toggle() {
-    const next = dark ? 'light' : 'dark';
-    writeBasemapChoice(next);
-    setChoice(next);
-  }
-  return { dark, choice, toggle };
 }
