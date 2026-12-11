@@ -36,6 +36,12 @@ export const TABLE_PLACE_IDS = {
   '180': 'place-zoe',
   '181': 'place-north-gate-jazz',
   '201': 'place-yoh',
+  '202': 'place-charlie',
+  '203': 'place-amora',
+  '204': 'place-hatyai-chicken',
+  '205': 'place-dantewada',
+  '206': 'place-moo-ping',
+  '207': 'place-kaphrao-nuea',
 };
 
 export const CATS = ['寺廟景點', '美食小吃', '咖啡廳泰奶', '按摩SPA', '必買購物', '夜市市集', '一日遊', '酒吧夜生活', '避雷清單'];

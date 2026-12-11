@@ -89,7 +89,7 @@ npm run preview
 - Tha Phae East｜塔佩路巷內｜查詢命中外府，不採用
 - Khao Soi Mae Manee｜24 Chotana Rd｜命中的是泛稱，不是這間
 - Cheevit Cheeva｜6 Siri Mangkalajarn Rd Lane 7｜命中點在東邊，與地址不符
-- CHARLIE THAI TEA｜尼曼 9 巷與 13 巷｜沒有店名相符的點
+- CHARLIE THAI TEA 的 13 巷外帶店仍無座標。尼曼 9 巷 KAME KAFE 已用 2026-12-11 的地圖座標標上。
 - Warm Up Cafe｜40 Nimman Rd｜無結果
 - Akha Ama La Fattoria｜175 Rachadamnoen Rd｜有同品牌另一筆但沒有帶回座標，不猜
 - CMU Night Market｜Soi Suthep｜無結果

@@ -27,7 +27,7 @@
       "area": "古城東",
       "address": "99/11-12 Chang Moi Tat Mai Rd",
       "hours": "每日 10:00–15:00",
-      "note": "粿汁（胡椒湯捲米粿條） 12/26 10:30 選配 座標來源：OSM（店名通用，約略）",
+      "note": "粿汁。建議約 10:30 到，推薦豬雜粿汁與脆皮豬肉飯。座標來源：OSM（店名通用，約略）。",
       "lat": 18.79003,
       "lng": 98.99866
     },
@@ -880,6 +880,36 @@
       "lat": 18.7776871,
       "lng": 98.995543,
       "group": "工作"
+    },
+    {
+      "id": "place-amora",
+      "name": "Amora 按摩",
+      "address": "201 Tha Phae Rd, Chiang Mai",
+      "hours": "每日 10:00–00:00",
+      "note": "按摩備選，沒有排進某一天。2026-12-11 Google 地圖：4.9（128 則）。",
+      "lat": 18.7881218,
+      "lng": 98.9967135,
+      "group": "按摩"
+    },
+    {
+      "id": "place-hatyai-chicken",
+      "name": "合艾炸雞二店",
+      "address": "17/1 Bumrung Buri Rd, Chiang Mai",
+      "hours": "06:00–21:00",
+      "note": "Hat Yai Fried Chicken 二店。用餐備選，沒有排進某一天。",
+      "lat": 18.7816131,
+      "lng": 98.9831774,
+      "group": "小吃"
+    },
+    {
+      "id": "place-dantewada",
+      "name": "Dantewada（แดนเทวดา）",
+      "address": "288 San Mahaphon, Mae Taeng, Chiang Mai",
+      "hours": "08:00–18:00",
+      "note": "湄登備選，沒有排進某一天。2026-12-11 Google 地圖：4.5（6,114 則），約 80 泰銖。",
+      "lat": 19.1232017,
+      "lng": 98.9420572,
+      "group": "一日遊"
     }
   ],
   "unresolved": [
@@ -997,11 +1027,6 @@
       "name": "Cheevit Cheeva",
       "address": "6 Siri Mangkalajarn Rd Lane 7",
       "reason": "命中點在東邊 99.02，與西邊地址不符，不採用。"
-    },
-    {
-      "name": "CHARLIE THAI TEA",
-      "address": "尼曼 9 巷與 13 巷",
-      "reason": "沒有店名相符的命中。"
     },
     {
       "name": "Warm Up Cafe",

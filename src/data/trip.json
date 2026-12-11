@@ -439,7 +439,7 @@
       "name": "Guay Jub Chang Moi Tat Mai",
       "address": "古城東｜99/11-12 Chang Moi Tat Mai Rd",
       "hours": "每日 10:00–15:00",
-      "note": "粿汁（胡椒湯捲米粿條） 12/26 10:30 選配 座標來源：OSM（店名通用，約略）",
+      "note": "粿汁。建議約 10:30 到，推薦豬雜粿汁與脆皮豬肉飯。座標來源：OSM（店名通用，約略）。",
       "lat": 18.79003,
       "lng": 98.99866,
       "kind": "food"
@@ -463,6 +463,36 @@
       "lat": 18.7839781,
       "lng": 99.002634,
       "kind": "attraction"
+    },
+    {
+      "id": "place-charlie",
+      "name": "CHARLIE THAI TEA × KAME KAFE",
+      "address": "Nimman Soi 9, Chiang Mai",
+      "hours": "營業到 22:00",
+      "note": "座位很少。2026-12-11 Google 地圖：4.9（1,567 則）。座標同日核對。",
+      "lat": 18.7976189,
+      "lng": 98.9683759,
+      "kind": "food"
+    },
+    {
+      "id": "place-kaphrao-nuea",
+      "name": "打拋牛肉 Kaphrao Nuea Nuea（กะเพราเนื้อเนื้อ）",
+      "address": "Lang Mor Night Market, Suthep Rd, Chiang Mai",
+      "hours": "17:00–22:00",
+      "note": "2026-12-11 Google 地圖：4.3（292 則）。12/24 晚上的備選，不在預設路線上。",
+      "lat": 18.7923247,
+      "lng": 98.9570583,
+      "kind": "food"
+    },
+    {
+      "id": "place-moo-ping",
+      "name": "昌普烤豬肉串（หมูปิ้งช้างเผือก）",
+      "address": "49/9 Chang Phueak Rd，Pan Cosmetic 旁邊",
+      "hours": "Google 列出 06:00–08:00，常常早賣完",
+      "note": "2026-12-11 Google 地圖：4.6（25 則）。12/28–12/30 上班前的早餐選配。",
+      "lat": 18.7970129,
+      "lng": 98.9862837,
+      "kind": "food"
     }
   ],
   "activities": [
@@ -1339,7 +1369,7 @@
       "id": "act-guayjub",
       "dayId": "day-20261226",
       "date": "2026-12-26",
-      "start": "10:40",
+      "start": "10:30",
       "durationMin": 40,
       "timezone": "Asia/Bangkok",
       "category": "food",
@@ -1357,7 +1387,7 @@
       },
       "transport": null,
       "film": null,
-      "notes": "每日 10:00–15:00。早市吃過就只點一小碗。同一時段的另一選是 Lung Khajohn（週六有開），兩家擇一，不疊在時間軸上。"
+      "notes": "建議約 10:30 到。推薦豬雜粿汁與脆皮豬肉飯。早市吃過就只點一小碗。Lung Khajohn 是同一時段的另一選，兩家擇一。"
     },
     {
       "id": "act-go-enp",
@@ -2441,6 +2471,126 @@
       "transport": null,
       "film": null,
       "notes": "落地後的安排不寫在這頁。"
+    },
+    {
+      "id": "act-charlie-24",
+      "dayId": "day-20261224",
+      "date": "2026-12-24",
+      "start": "18:15",
+      "durationMin": 40,
+      "timezone": "Asia/Bangkok",
+      "category": "food",
+      "name": "選配：CHARLIE THAI TEA × KAME KAFE",
+      "placeId": "place-charlie",
+      "locked": false,
+      "optional": true,
+      "timeTentative": false,
+      "cost": {
+        "amount": null,
+        "currency": "THB",
+        "scope": "person",
+        "status": "unconfirmed",
+        "note": "未查到單筆價格，不估算。"
+      },
+      "transport": null,
+      "film": null,
+      "notes": "尼曼 9 巷。營業到 22:00，座位很少。2026-12-11 Google 地圖 4.9（1,567 則）。不在預設路線上。"
+    },
+    {
+      "id": "act-kaphrao-24",
+      "dayId": "day-20261224",
+      "date": "2026-12-24",
+      "start": "19:00",
+      "durationMin": 60,
+      "timezone": "Asia/Bangkok",
+      "category": "food",
+      "name": "選配：打拋牛肉 Kaphrao Nuea Nuea",
+      "placeId": "place-kaphrao-nuea",
+      "locked": false,
+      "optional": true,
+      "timeTentative": false,
+      "cost": {
+        "amount": null,
+        "currency": "THB",
+        "scope": "person",
+        "status": "unconfirmed",
+        "note": "未查到單筆價格，不估算。"
+      },
+      "transport": null,
+      "film": null,
+      "notes": "Lang Mor 夜市，Suthep 路。17:00–22:00。2026-12-11 Google 地圖 4.3（292 則）。可取代尼曼晚餐，不在預設路線上。"
+    },
+    {
+      "id": "act-pork-28",
+      "dayId": "day-20261228",
+      "date": "2026-12-28",
+      "start": "06:30",
+      "durationMin": 50,
+      "timezone": "Asia/Bangkok",
+      "category": "food",
+      "name": "選配：昌普烤豬肉串",
+      "placeId": "place-moo-ping",
+      "locked": false,
+      "optional": true,
+      "timeTentative": false,
+      "cost": {
+        "amount": null,
+        "currency": "THB",
+        "scope": "person",
+        "status": "unconfirmed",
+        "note": "未查到單筆價格，不估算。"
+      },
+      "transport": null,
+      "film": null,
+      "notes": "Google 列出 06:00–08:00，常常早賣完。2026-12-11 評分 4.6（25 則）。上班前可去。"
+    },
+    {
+      "id": "act-pork-29",
+      "dayId": "day-20261229",
+      "date": "2026-12-29",
+      "start": "06:30",
+      "durationMin": 50,
+      "timezone": "Asia/Bangkok",
+      "category": "food",
+      "name": "選配：昌普烤豬肉串",
+      "placeId": "place-moo-ping",
+      "locked": false,
+      "optional": true,
+      "timeTentative": false,
+      "cost": {
+        "amount": null,
+        "currency": "THB",
+        "scope": "person",
+        "status": "unconfirmed",
+        "note": "未查到單筆價格，不估算。"
+      },
+      "transport": null,
+      "film": null,
+      "notes": "Google 列出 06:00–08:00，常常早賣完。上班前可去。"
+    },
+    {
+      "id": "act-pork-30",
+      "dayId": "day-20261230",
+      "date": "2026-12-30",
+      "start": "06:30",
+      "durationMin": 50,
+      "timezone": "Asia/Bangkok",
+      "category": "food",
+      "name": "選配：昌普烤豬肉串",
+      "placeId": "place-moo-ping",
+      "locked": false,
+      "optional": true,
+      "timeTentative": false,
+      "cost": {
+        "amount": null,
+        "currency": "THB",
+        "scope": "person",
+        "status": "unconfirmed",
+        "note": "未查到單筆價格，不估算。"
+      },
+      "transport": null,
+      "film": null,
+      "notes": "Google 列出 06:00–08:00，常常早賣完。退房當天若起得來可去。"
     }
   ],
   "expenses": [
