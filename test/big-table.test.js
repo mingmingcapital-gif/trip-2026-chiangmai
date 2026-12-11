@@ -6,10 +6,10 @@ import { findPrivacyIssues } from '../src/lib/privacy.js';
 import { DARK_TILES } from '../src/lib/basemap.js';
 
 test('大表格是 200 筆獨立資料', () => {
-  assert.equal(rows.length, 208);
-  assert.equal(new Set(rows.map((row) => row.id)).size, 208);
+  assert.equal(rows.length, 210);
+  assert.equal(new Set(rows.map((row) => row.id)).size, 210);
   assert.equal(rows[0].id, '001');
-  assert.equal(rows.at(-1).id, '208');
+  assert.equal(rows.at(-1).id, '210');
   assert.equal(rows.find((row) => row.id === '201').name, 'Yoh（โยว）');
   assert.deepEqual(findPrivacyIssues(rows), []);
   assert.doesNotMatch(DARK_TILES.url, /apikey|api_key|token=/i);
@@ -32,6 +32,15 @@ test('只配對名稱確定、而且已有座標的地點', () => {
   assert.deepEqual(byId['206'].dates, ['2026-12-28', '2026-12-29', '2026-12-30']);
   assert.equal(byId['208'].placeId, null);
   assert.equal(byId['208'].lat, null);
+  assert.equal(byId['209'].placeId, 'place-jj-pad-thai');
+  assert.deepEqual(byId['209'].dates, []);
+  assert.equal(byId['209'].lat, 18.8085219);
+  assert.equal(byId['209'].lng, 98.9638507);
+  assert.equal(byId['210'].placeId, 'place-moat-house');
+  assert.deepEqual(byId['210'].dates, ['2026-12-29']);
+  assert.equal(byId['210'].lat, 18.7859523);
+  assert.equal(byId['210'].lng, 98.9929463);
+  assert.equal(byId['145'].placeId, null);
   assert.equal(byId['055'].placeId, null);
   assert.equal(byId['074'].placeId, null);
   assert.equal(byId['161'].placeId, null);

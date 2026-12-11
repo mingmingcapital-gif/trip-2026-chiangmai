@@ -80,7 +80,7 @@
       "city": "清邁",
       "glyph": "work",
       "glyphLabel": "遠端上班",
-      "summary": "08:00–17:00 鎖定。晚上 Ekachan，可改 Belén。"
+      "summary": "08:00–17:00 鎖定。晚上 Ekachan，可改 Belén。The Moat House 是晚上選配。"
     },
     {
       "id": "day-20261230",
@@ -493,6 +493,16 @@
       "lat": 18.7970129,
       "lng": 98.9862837,
       "kind": "food"
+    },
+    {
+      "id": "place-moat-house",
+      "name": "The Moat House",
+      "address": "3/33 Mun Mueang Rd, 古城",
+      "hours": "每日營業時間未查到",
+      "note": "古城屋頂酒吧。2026-12-11 Google 地圖：4.6（585 則）。有貼文寫週二 19:00 語言交換，時間未核對，這頁不附來源。",
+      "lat": 18.7859523,
+      "lng": 98.9929463,
+      "kind": "attraction"
     }
   ],
   "activities": [
@@ -2591,6 +2601,30 @@
       "transport": null,
       "film": null,
       "notes": "Google 列出 06:00–08:00，常常早賣完。退房當天若起得來可去。"
+    },
+    {
+      "id": "act-moat-29",
+      "dayId": "day-20261229",
+      "date": "2026-12-29",
+      "start": "20:00",
+      "durationMin": 80,
+      "timezone": "Asia/Bangkok",
+      "category": "attraction",
+      "name": "選配：The Moat House",
+      "placeId": "place-moat-house",
+      "locked": false,
+      "optional": true,
+      "timeTentative": false,
+      "cost": {
+        "amount": null,
+        "currency": "THB",
+        "scope": "person",
+        "status": "unconfirmed",
+        "note": "未查到單筆價格，不估算。"
+      },
+      "transport": null,
+      "film": null,
+      "notes": "古城屋頂酒吧。排在 20:00，不和 Belén、Big C 這兩個選配重疊。有貼文寫週二 19:00 語言交換，時間未核對；若改去 19:00，會和晚餐重疊。不在預設路線上。"
     }
   ],
   "expenses": [

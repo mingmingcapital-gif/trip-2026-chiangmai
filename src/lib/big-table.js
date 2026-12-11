@@ -42,6 +42,8 @@ export const TABLE_PLACE_IDS = {
   '205': 'place-dantewada',
   '206': 'place-moo-ping',
   '207': 'place-kaphrao-nuea',
+  '209': 'place-jj-pad-thai',
+  '210': 'place-moat-house',
 };
 
 export const CATS = ['寺廟景點', '美食小吃', '咖啡廳泰奶', '按摩SPA', '必買購物', '夜市市集', '一日遊', '酒吧夜生活', '避雷清單'];

@@ -910,6 +910,16 @@
       "lat": 19.1232017,
       "lng": 98.9420572,
       "group": "一日遊"
+    },
+    {
+      "id": "place-jj-pad-thai",
+      "name": "JJ 炒河粉（ผัดไทย เจเจ）",
+      "address": "Jed Yod–Chang Khian Rd, Chang Phueak, Chiang Mai",
+      "hours": "11:30–22:30",
+      "note": "現點現做，出餐偏慢。2026-12-11 Google 地圖：4.7（215 則）。用餐備選，沒有排進某一天。",
+      "lat": 18.8085219,
+      "lng": 98.9638507,
+      "group": "小吃"
     }
   ],
   "unresolved": [
